@@ -1,0 +1,36 @@
+[package]
+name = "electro_photonic_bridge"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Cross-Domain Co-Simulation Bridge connecting IEEE 1800 HDL Registers, Electro-Optic DAC/Heaters, Differentiable Photonic Circuits, Quantum Fock States, and Physical GDSII Layout"
+
+[dependencies]
+sim_core = { workspace = true }
+ffi = { workspace = true }
+scheduler = { workspace = true }
+sva = { workspace = true }
+frontend = { workspace = true }
+uvm = { workspace = true }
+eda_solver = { workspace = true }
+coverage = { workspace = true }
+ultra_sim = { workspace = true }
+layout_sim = { workspace = true }
+photonic_qpu = { workspace = true }
+photonic_neuromorphic = { workspace = true }
+diff_photonic_core = { workspace = true }
+diff_photonic_circuit = { workspace = true }
+diff_photonic_models = { workspace = true }
+diff_photonic_solvers = { workspace = true }
+diff_photonic_quantum = { workspace = true }
+diff_photonic_electro_opt = { workspace = true }
+diff_photonic_pdk = { workspace = true }
+diff_photonic_qec = { workspace = true }
+diff_photonic_cpo = { workspace = true }
+photon_eda_project = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

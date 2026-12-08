@@ -1,0 +1,21 @@
+[package]
+name = "sim_gui"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "sim_gui"
+path = "src/main.rs"
+
+[dependencies]
+sim_core = { workspace = true }
+frontend = { workspace = true }
+layout_sim = { workspace = true }
+ultra_sim = { workspace = true }
+sva = { workspace = true }
+coverage = { workspace = true }
+
+[lints]
+workspace = true

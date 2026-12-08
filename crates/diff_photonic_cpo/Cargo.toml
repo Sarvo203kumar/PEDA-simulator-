@@ -1,0 +1,15 @@
+[package]
+name = "diff_photonic_cpo"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Co-Packaged Optics (CPO), 3D Heterogeneous Chiplet Interconnect & UCIe-A Multi-Die Bridge"
+
+[dependencies]
+
+[dev-dependencies]
+criterion = { workspace = true }
+
+[lints]
+workspace = true

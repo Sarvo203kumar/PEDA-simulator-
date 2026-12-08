@@ -1,0 +1,16 @@
+[package]
+name = "uvm"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+sim_core = { workspace = true }
+scheduler = { workspace = true }
+slotmap = { workspace = true }
+eda_solver = { workspace = true }
+serde = { workspace = true }
+
+[lints]
+workspace = true

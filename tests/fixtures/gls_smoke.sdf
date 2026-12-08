@@ -1,0 +1,15 @@
+(DELAYFILE
+  (SDFVERSION "3.0")
+  (DESIGN "gls_smoke_top")
+  (VENDOR "Photon-EDA")
+  (TIMESCALE 1ns)
+  (CELL
+    (CELLTYPE "sky130_smoke_buf")
+    (INSTANCE u0)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH A X (0.10:0.12:0.15) (0.10:0.12:0.15))
+      )
+    )
+  )
+)

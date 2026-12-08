@@ -1,0 +1,20 @@
+[package]
+name = "diff_photonic_layout"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Photonic layout adapter, Optical Layout-Versus-Schematic (LVS), spatial port snapping, and GDS netlist extraction"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+diff_photonic_core = { workspace = true }
+diff_photonic_circuit = { workspace = true }
+diff_photonic_models = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

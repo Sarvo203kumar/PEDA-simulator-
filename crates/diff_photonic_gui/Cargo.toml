@@ -1,0 +1,20 @@
+[package]
+name = "diff_photonic_gui"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Native Photonic EDA Interactive GUI Workbench & Multiphysics Visualizer"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+diff_photonic_core = { workspace = true }
+diff_photonic_solvers = { workspace = true }
+diff_photonic_quantum = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

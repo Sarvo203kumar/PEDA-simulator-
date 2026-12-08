@@ -1,0 +1,23 @@
+[package]
+name = "pennylane_rust"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "High-performance native Rust quantum state-vector simulation engine and photonic bridge for PennyLane"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+diff_photonic_core = { workspace = true }
+diff_photonic_quantum = { workspace = true }
+rayon = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }
+
+[lints]
+workspace = true

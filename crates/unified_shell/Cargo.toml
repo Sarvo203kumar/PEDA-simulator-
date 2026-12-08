@@ -1,0 +1,45 @@
+[package]
+name = "unified_shell"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Unified Photon-EDA Shell & Workbench composing HDL Simulation, Photonic Quantum Simulation, Electro-Photonic Bridge, and Physical Layout Panels"
+
+[[bin]]
+name = "photon_eda"
+path = "src/bin/photon_eda.rs"
+
+[[bin]]
+name = "photon_eda_gui"
+path = "src/bin/photon_eda_gui.rs"
+
+[[test]]
+name = "cross_domain_integration_test"
+path = "../../tests/cross_domain_integration_test.rs"
+
+[features]
+default = ["serve"]
+serve = ["dep:diff_photonic_service"]
+
+[dependencies]
+sim_core = { workspace = true }
+scheduler = { workspace = true }
+frontend = { workspace = true }
+diff_photonic_core = { workspace = true }
+diff_photonic_circuit = { workspace = true }
+diff_photonic_quantum = { workspace = true }
+diff_photonic_pdk = { workspace = true }
+diff_photonic_gui = { workspace = true }
+diff_photonic_service = { workspace = true, optional = true }
+photon_eda_project = { workspace = true }
+electro_photonic_bridge = { workspace = true }
+ultra_sim = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+diff_photonic_service = { workspace = true }
+
+[lints]
+workspace = true

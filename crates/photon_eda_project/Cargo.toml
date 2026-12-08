@@ -1,0 +1,14 @@
+[package]
+name = "photon_eda_project"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Unified Photon-EDA Project Manifest (TOML/JSON) and Session Configuration"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,137 @@
+{
+  "exit_code": 0,
+  "counts": {
+    "passed": 25,
+    "failed": 0,
+    "skipped": 0,
+    "error": 0
+  },
+  "unsupported_fallbacks": {},
+  "results": [
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/default_qubit/test_default_qubit.py::TestBasicCircuit::test_basic_circuit_numpy[None]",
+      "status": "passed",
+      "duration_s": 0.0053
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/default_qubit/test_default_qubit.py::TestBasicCircuit::test_basic_circuit_numpy[1]",
+      "status": "passed",
+      "duration_s": 0.0023
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/default_qubit/test_default_qubit.py::TestBasicCircuit::test_basic_circuit_numpy[2]",
+      "status": "passed",
+      "duration_s": 0.001
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/default_qubit/test_default_qubit.py::TestBasicCircuit::test_basic_circuit_numpy_with_config[None]",
+      "status": "passed",
+      "duration_s": 0.001
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/default_qubit/test_default_qubit.py::TestBasicCircuit::test_basic_circuit_numpy_with_config[1]",
+      "status": "passed",
+      "duration_s": 0.001
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/default_qubit/test_default_qubit.py::TestBasicCircuit::test_basic_circuit_numpy_with_config[2]",
+      "status": "passed",
+      "duration_s": 0.001
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestGates::test_identity[inp_state0]",
+      "status": "passed",
+      "duration_s": 0.0008
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestGates::test_identity[inp_state1]",
+      "status": "passed",
+      "duration_s": 0.0009
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestGates::test_rotation",
+      "status": "passed",
+      "duration_s": 0.0006
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestGates::test_squeezing",
+      "status": "passed",
+      "duration_s": 0.0004
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestGates::test_quadratic_phase",
+      "status": "passed",
+      "duration_s": 0.0003
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestGates::test_beamsplitter",
+      "status": "passed",
+      "duration_s": 0.0004
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestGates::test_two_mode_squeezing",
+      "status": "passed",
+      "duration_s": 0.0007
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestGates::test_controlled_addition",
+      "status": "passed",
+      "duration_s": 0.0006
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestGates::test_controlled_phase",
+      "status": "passed",
+      "duration_s": 0.0006
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestStates::test_vacuum_state",
+      "status": "passed",
+      "duration_s": 0.0012
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestStates::test_coherent_state",
+      "status": "passed",
+      "duration_s": 0.0003
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestStates::test_squeezed_state",
+      "status": "passed",
+      "duration_s": 0.0004
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestStates::test_displaced_squeezed_state",
+      "status": "passed",
+      "duration_s": 0.0004
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestDefaultGaussianDevice::test_apply_squeezedstate",
+      "status": "passed",
+      "duration_s": 0.001
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestDefaultGaussianDevice::test_apply_displacement",
+      "status": "passed",
+      "duration_s": 0.0007
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestDefaultGaussianDevice::test_expectation",
+      "status": "passed",
+      "duration_s": 0.0031
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestDefaultGaussianDevice::test_variance_coherent_homodyne",
+      "status": "passed",
+      "duration_s": 0.0011
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestDefaultGaussianIntegration::test_gaussian_circuit",
+      "status": "passed",
+      "duration_s": 0.0201
+    },
+    {
+      "nodeid": "external_tests/pennylane/tests/devices/test_default_gaussian.py::TestDefaultGaussianIntegration::test_gaussian_identity",
+      "status": "passed",
+      "duration_s": 0.0212
+    }
+  ]
+}

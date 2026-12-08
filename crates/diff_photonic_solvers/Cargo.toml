@@ -1,0 +1,21 @@
+[package]
+name = "diff_photonic_solvers"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Pure-Rust optical device solvers: 2D semi-vectorial mode solver, EME star product, and wgpu FDTD"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+diff_photonic_core = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+diff_photonic_pdk = { workspace = true }
+
+[lints]
+workspace = true

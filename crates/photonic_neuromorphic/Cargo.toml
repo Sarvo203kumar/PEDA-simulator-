@@ -1,0 +1,17 @@
+[package]
+name = "photonic_neuromorphic"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Neuromorphic Photonic Computing & In-Situ Optical Neural Network (ONN) Tensor Accelerator"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }
+
+[lints]
+workspace = true

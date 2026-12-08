@@ -1,0 +1,7 @@
+; QuestaSim Pure Rust Library Manifest
+Library = std
+Version = 10.4e-rust
+Created = 2026-11-20 12:00:00 UTC
+[DesignUnits]
+standard|package|lib/src/std/standard.vhd|2026-11-20 12:00:00 UTC|0|0|0
+textio|package|lib/src/std/textio.vhd|2026-11-20 12:00:00 UTC|0|0|0

@@ -1,0 +1,18 @@
+[package]
+name = "diff_photonic_models"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Canonical parameterized compact models (waveguide, coupler, ring, MZI, phase shifter) and Touchstone reader/writer"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+diff_photonic_core = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

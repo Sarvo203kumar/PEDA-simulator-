@@ -1,0 +1,15 @@
+[package]
+name = "diff_photonic_qec"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Fault-Tolerant Optical Quantum Error Correction (FT-QEC), GKP QuModes & 3D RHG Decoders"
+
+[dependencies]
+
+[dev-dependencies]
+criterion = { workspace = true }
+
+[lints]
+workspace = true

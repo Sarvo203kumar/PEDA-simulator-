@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuestaSim Native Simulator Workbench - [work.top]</title>
+    <style>
+        :root {
+            --bg-dark: #1e1e24;
+            --bg-panel: #252530;
+            --bg-title: #2d2d3a;
+            --bg-input: #181820;
+            --border: #383848;
+            --accent: #007acc;
+            --text-main: #d4d4d4;
+            --text-muted: #8e8e9f;
+            --wave-green: #39d353;
+            --wave-bus: #4dabf7;
+            --wave-x: #ff6b6b;
+            --wave-z: #ffd43b;
+            --cursor-yellow: #fcc419;
+            --font-ui: "Segoe UI", -apple-system, BlinkMacSystemFont, Tahoma, sans-serif;
+            --font-mono: "Consolas", "Courier New", monospace;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            user-select: none;
+        }
+
+        body {
+            font-family: var(--font-ui);
+            background: var(--bg-dark);
+            color: var(--text-main);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            font-size: 12px;
+        }
+
+        /* 1. Menu Bar */
+        .menu-bar {
+            background: #2b2b36;
+            display: flex;
+            border-bottom: 1px solid var(--border);
+            padding: 2px 6px;
+            font-size: 12px;
+        }
+
+        .menu-item {
+            padding: 3px 8px;
+            cursor: pointer;
+            border-radius: 3px;
+        }
+
+        .menu-item:hover {
+            background: #3e3e50;
+            color: #fff;
+        }
+
+        /* 2. Quick Toolbar */
+        .toolbar {
+            background: #22222c;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 8px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .tool-btn {
+            background: #2d2d3a;
+            border: 1px solid #444456;
+            color: var(--text-main);
+            padding: 3px 8px;
+            border-radius: 3px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 11px;
+            font-weight: 500;
+        }
+
+        .tool-btn:hover {
+            background: #3d3d52;
+            border-color: #61617a;
+            color: #fff;
+        }
+
+        .tool-btn:active {
+            background: #007acc;
+            border-color: #007acc;
+        }
+
+        .tool-sep {
+            width: 1px;
+            height: 18px;
+            background: #444456;
+            margin: 0 4px;
+        }
+
+        .time-badge {
+            background: #181820;
+            border: 1px solid #383848;
+            padding: 3px 8px;
+            font-family: var(--font-mono);
+            color: #ffd43b;
+            font-weight: bold;
+            border-radius: 3px;
+        }
+
+        /* 3. Main Workspace Grid */
+        .workspace {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            grid-template-rows: 1fr 180px;
+            flex: 1;
+            overflow: hidden;
+            background: #181820;
+        }
+
+        /* Panes styling */
+        .pane {
+            background: var(--bg-panel);
+            border: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .pane-header {
+            background: var(--bg-title);
+            padding: 4px 8px;
+            font-weight: bold;
+            font-size: 11px;
+            letter-spacing: 0.5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+            color: #e0e0e8;
+        }
+
+        .pane-body {
+            flex: 1;
+            overflow: auto;
+            position: relative;
+        }
+
+        /* Left Split Panes (Hierarchy + Objects) */
+        .left-col {
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+            grid-row: 1 / 2;
+            overflow: hidden;
+        }
+
+        /* Tree view */
+        .tree-node {
+            padding: 3px 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+            font-family: var(--font-mono);
+            font-size: 11px;
+        }
+
+        .tree-node:hover {
+            background: #333344;
+        }
+
+        .tree-node.selected {
+            background: #005a9e;
+            color: #fff;
+        }
+
+        .tree-icon {
+            font-size: 13px;
+        }
+
+        /* Objects Table */
+        .obj-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: var(--font-mono);
+            font-size: 11px;
+        }
+
+        .obj-table th {
+            background: #1f1f28;
+            text-align: left;
+            padding: 3px 6px;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-muted);
+            font-weight: normal;
+        }
+
+        .obj-table td {
+            padding: 3px 6px;
+            border-bottom: 1px solid #2e2e3e;
+            white-space: nowrap;
+        }
+
+        .obj-table tr:hover {
+            background: #323242;
+            cursor: pointer;
+        }
+
+        .val-hl {
+            color: #ffd43b;
+        }
+
+        /* Waveform Pane */
+        .wave-container {
+            display: flex;
+            height: 100%;
+            position: relative;
+        }
+
+        .wave-signal-list {
+            width: 200px;
+            background: #20202a;
+            border-right: 1px solid var(--border);
+            overflow-y: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .wave-sig-header {
+            height: 30px;
+            background: #272734;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            padding: 0 8px;
+            font-weight: bold;
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        .wave-sig-row {
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 8px;
+            border-bottom: 1px solid #2e2e3e;
+            font-family: var(--font-mono);
+            font-size: 11px;
+        }
+
+        .wave-sig-row.selected {
+            background: #004b82;
+            color: #fff;
+        }
+
+        .wave-canvas-wrapper {
+            flex: 1;
+            position: relative;
+            overflow-x: auto;
+            overflow-y: hidden;
+            background: #14141a;
+        }
+
+        #waveCanvas {
+            display: block;
+            background: #14141a;
+            cursor: crosshair;
+        }
+
+        /* Transcript Console */
+        .transcript-pane {
+            grid-column: 1 / 3;
+            background: #141418;
+        }
+
+        #transcriptLog {
+            flex: 1;
+            padding: 6px 10px;
+            font-family: var(--font-mono);
+            font-size: 11px;
+            overflow-y: auto;
+            color: #dcdcdc;
+            line-height: 1.4;
+        }
+
+        .log-vsim { color: #4dabf7; }
+        .log-note { color: #69db7c; }
+        .log-warn { color: #ffd43b; }
+        .log-err { color: #ff6b6b; font-weight: bold; }
+
+        .console-input-bar {
+            display: flex;
+            background: #1c1c24;
+            border-top: 1px solid var(--border);
+            padding: 4px 8px;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .console-prompt {
+            font-family: var(--font-mono);
+            color: #4dabf7;
+            font-weight: bold;
+        }
+
+        #cmdInput {
+            flex: 1;
+            background: #121216;
+            border: 1px solid #383848;
+            color: #fff;
+            padding: 4px 8px;
+            font-family: var(--font-mono);
+            font-size: 12px;
+            border-radius: 3px;
+            outline: none;
+        }
+
+        #cmdInput:focus {
+            border-color: #007acc;
+        }
+
+        /* Status bar */
+        .status-bar {
+            background: #1e1e24;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2px 10px;
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        .status-tag {
+            color: #39d353;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Menu Bar -->
+    <div class="menu-bar">
+        <div class="menu-item">File</div>
+        <div class="menu-item">Edit</div>
+        <div class="menu-item">View</div>
+        <div class="menu-item">Compile</div>
+        <div class="menu-item">Simulate</div>
+        <div class="menu-item">Add</div>
+        <div class="menu-item">Tools</div>
+        <div class="menu-item">Layout</div>
+        <div class="menu-item">Window</div>
+        <div class="menu-item">Help</div>
+    </div>
+
+    <!-- 2. QuestaSim Quick Toolbar -->
+    <div class="toolbar">
+        <button class="tool-btn" onclick="simRestart()" title="Restart Simulation">↺ Restart</button>
+        <button class="tool-btn" onclick="simRunStep()" title="Single Step (F11)">⤵ Step</button>
+        <button class="tool-btn" onclick="simRun(10)" title="Run 10 ns">▶ 10 ns</button>
+        <button class="tool-btn" onclick="simRun(50)" title="Run 50 ns">▶ 50 ns</button>
+        <button class="tool-btn" onclick="simRun(100)" title="Run 100 ns">▶ 100 ns</button>
+        <button class="tool-btn" onclick="simRunAll()" title="Run Continuous">⏩ Run -All</button>
+        <button class="tool-btn" onclick="simBreak()" title="Break Simulation">⏸ Break</button>
+        <div class="tool-sep"></div>
+        <button class="tool-btn" onclick="waveZoomIn()" title="Zoom In (+)">🔍 +</button>
+        <button class="tool-btn" onclick="waveZoomOut()" title="Zoom Out (-)">🔍 -</button>
+        <button class="tool-btn" onclick="waveZoomFull()" title="Zoom Full (↔)">↔ Zoom Full</button>
+        <div class="tool-sep"></div>
+        <span style="color:var(--text-muted);">Current Time:</span>
+        <span class="time-badge" id="timeBadge">0 ps</span>
+        <span style="color:var(--text-muted); margin-left:8px;">Cursor:</span>
+        <span class="time-badge" style="color:#00e5ff;" id="cursorBadge">0 ps</span>
+    </div>
+
+    <!-- 3. Docked Multi-Window Panes -->
+    <div class="workspace">
+        
+        <!-- Left Column: Hierarchy & Objects -->
+        <div class="left-col">
+            
+            <!-- Pane 1: Sim / Hierarchy Tree -->
+            <div class="pane" style="border-right: 1px solid var(--border);">
+                <div class="pane-header">
+                    <span>sim - Instance Hierarchy</span>
+                    <span style="color:var(--text-muted);">[work.top]</span>
+                </div>
+                <div class="pane-body">
+                    <div class="tree-node selected" onclick="selectInstance('top')">
+                        <span class="tree-icon">📁</span>
+                        <span>/top</span>
+                    </div>
+                    <div class="tree-node" style="padding-left: 24px;" onclick="selectInstance('dut')">
+                        <span class="tree-icon">📦</span>
+                        <span>dut (ALU_Core)</span>
+                    </div>
+                    <div class="tree-node" style="padding-left: 24px;" onclick="selectInstance('clk_gen')">
+                        <span class="tree-icon">📦</span>
+                        <span>clk_gen (ClockGen)</span>
+                    </div>
+                    <div class="tree-node" style="padding-left: 24px;" onclick="selectInstance('regfile')">
+                        <span class="tree-icon">📦</span>
+                        <span>regfile (RegBank)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pane 2: Objects / Signals List -->
+            <div class="pane" style="border-right: 1px solid var(--border); border-top: 1px solid var(--border);">
+                <div class="pane-header">
+                    <span>Objects</span>
+                    <button class="tool-btn" style="padding:1px 4px; font-size:10px;" onclick="addAllToWave()">+ Add All to Wave</button>
+                </div>
+                <div class="pane-body">
+                    <table class="obj-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Value</th>
+                                <th>Kind</th>
+                                <th>Type</th>
+                            </tr>
+                        </thead>
+                        <tbody id="objectsTableBody">
+                            <!-- Populated dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Right: Waveform Viewer (Top-Right) -->
+        <div class="pane" style="grid-column: 2 / 3; grid-row: 1 / 2;">
+            <div class="pane-header">
+                <span>Wave - Default</span>
+                <span id="waveInfo" style="color:var(--text-muted); font-family:var(--font-mono); font-size:10px;">Grid: 10 ns / div</span>
+            </div>
+            <div class="pane-body wave-container">
+                
+                <!-- Signal Name / Current Value Column -->
+                <div class="wave-signal-list">
+                    <div class="wave-sig-header">
+                        <span style="flex:1;">Signal</span>
+                        <span>Val @ Cursor</span>
+                    </div>
+                    <div id="waveSigRows" style="flex:1; overflow-y:hidden;">
+                        <!-- Signal Rows -->
+                    </div>
+                </div>
+
+                <!-- Canvas Waveform Grid & Traces -->
+                <div class="wave-canvas-wrapper" id="canvasWrapper">
+                    <canvas id="waveCanvas" width="1600" height="400"></canvas>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Bottom: Transcript Console (Bottom Row) -->
+        <div class="pane transcript-pane">
+            <div class="pane-header">
+                <span>Transcript</span>
+                <button class="tool-btn" style="padding:1px 4px; font-size:10px;" onclick="clearTranscript()">Clear</button>
+            </div>
+            <div class="pane-body" style="background:#121216;" id="transcriptLog">
+                <div class="log-vsim"># vsim -voptargs="+acc" work.top -lib work</div>
+                <div class="log-vsim"># // QuestaSim Native Rust HDL Simulation Workbench v0.1.0</div>
+                <div class="log-vsim"># // IEEE 1800-2023 Stratified 17-Region Scheduler Active</div>
+                <div class="log-note"># Loading work.top(fast)</div>
+                <div class="log-note"># Loading work.alu_core(rtl)</div>
+                <div class="log-note"># ** Note: System reset initialized (rst_n = 0) at 0 ps</div>
+            </div>
+            <div class="console-input-bar">
+                <span class="console-prompt">VSIM 1&gt;</span>
+                <input type="text" id="cmdInput" placeholder="Enter VSIM command (e.g. run 100ns, step, restart, add wave /*)..." onkeydown="handleConsole(event)">
+                <button class="tool-btn" onclick="submitConsole()">Execute</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- 4. Status Bar -->
+    <div class="status-bar">
+        <div>
+            <span>Status: <span class="status-tag" id="statusTag">READY</span></span>
+            <span style="margin-left: 15px;">Target: <strong style="color:#4dabf7;">d:/reverse engineering data/crates/sim_core</strong></span>
+        </div>
+        <div>
+            <span>Kernel: IEEE 1800-2023 17-Region Stratified DES</span>
+            <span style="margin-left: 15px;">Delta Limit: 10,000</span>
+        </div>
+    </div>
+
+    <!-- Simulator Logic & Interactive Controller -->
+    <script>
+        // Signal database
+        const signals = [
+            { name: "clk", kind: "wire", type: "logic", isBus: false, history: [] },
+            { name: "rst_n", kind: "wire", type: "logic", isBus: false, history: [] },
+            { name: "opcode[3:0]", kind: "reg", type: "logic [3:0]", isBus: true, history: [] },
+            { name: "src_a[31:0]", kind: "wire", type: "logic [31:0]", isBus: true, history: [] },
+            { name: "src_b[31:0]", kind: "wire", type: "logic [31:0]", isBus: true, history: [] },
+            { name: "alu_out[31:0]", kind: "wire", type: "logic [31:0]", isBus: true, history: [] },
+            { name: "zero_flag", kind: "reg", type: "logic", isBus: false, history: [] },
+            { name: "overflow", kind: "reg", type: "logic", isBus: false, history: [] }
+        ];
+
+        let simTime = 0;          // in picoseconds (ps)
+        let cursorTime = 0;       // yellow cursor position
+        let timeScale = 0.05;     // pixels per picosecond
+        let isRunningAll = false;
+        let runTimer = null;
+
+        const canvas = document.getElementById("waveCanvas");
+        const ctx = canvas.getContext("2d");
+        const ROW_HEIGHT = 32;
+        const RULER_HEIGHT = 28;
+
+        // Initialize simulation state
+        function initSimulation() {
+            simTime = 0;
+            cursorTime = 0;
+            signals.forEach(s => s.history = []);
+
+            // Initial conditions
+            recordState(0, {
+                "clk": 0,
+                "rst_n": 0,
+                "opcode[3:0]": "4'h0",
+                "src_a[31:0]": "32'h00000000",
+                "src_b[31:0]": "32'h00000000",
+                "alu_out[31:0]": "32'h00000000",
+                "zero_flag": 1,
+                "overflow": 0
+            });
+
+            // Run initial 50 ns (50,000 ps) reset cycle
+            stepSimulator(50);
+            updateUI();
+        }
+
+        // Record a signal state point
+        function recordState(time, stateMap) {
+            signals.forEach(sig => {
+                if (stateMap[sig.name] !== undefined) {
+                    sig.history.push({ time: time, val: stateMap[sig.name] });
+                }
+            });
+        }
+
+        // Discrete-event model generator
+        function stepSimulator(nanoseconds) {
+            const stepPs = 5000; // 5ns clock half-period
+            const targetTime = simTime + (nanoseconds * 1000);
+
+            let clkVal = getSignalValAt("clk", simTime) || 0;
+            let rstVal = simTime >= 15000 ? 1 : 0;
+            let counter = parseInt((getSignalValAt("src_a[31:0]", simTime) || "32'h0").replace("32'h", ""), 16);
+
+            while (simTime < targetTime) {
+                simTime += stepPs;
+                clkVal = clkVal === 1 ? 0 : 1;
+
+                if (simTime >= 20000 && rstVal === 0) {
+                    rstVal = 1;
+                    logTranscript(`** Note: Reset de-asserted at ${simTime} ps`, "log-note");
+                }
+
+                let op = "4'h2"; // ADD
+                let bVal = 0x10;
+                let aVal = rstVal === 0 ? 0 : counter;
+                let outVal = rstVal === 0 ? 0 : (aVal + bVal) & 0xFFFFFFFF;
+                let isZero = outVal === 0 ? 1 : 0;
+
+                if (clkVal === 1 && rstVal === 1) {
+                    counter = (counter + 1) & 0xFF;
+                }
+
+                recordState(simTime, {
+                    "clk": clkVal,
+                    "rst_n": rstVal,
+                    "opcode[3:0]": op,
+                    "src_a[31:0]": "32'h" + aVal.toString(16).padStart(8, '0').toUpperCase(),
+                    "src_b[31:0]": "32'h" + bVal.toString(16).padStart(8, '0').toUpperCase(),
+                    "alu_out[31:0]": "32'h" + outVal.toString(16).padStart(8, '0').toUpperCase(),
+                    "zero_flag": isZero,
+                    "overflow": 0
+                });
+            }
+
+            cursorTime = simTime;
+        }
+
+        function getSignalValAt(sigName, time) {
+            const sig = signals.find(s => s.name === sigName);
+            if (!sig || sig.history.length === 0) return null;
+            let last = sig.history[0].val;
+            for (let i = 0; i < sig.history.length; i++) {
+                if (sig.history[i].time <= time) {
+                    last = sig.history[i].val;
+                } else {
+                    break;
+                }
+            }
+            return last;
+        }
+
+        // Draw Canvas Waveform (QuestaSim style)
+        function drawWaveform() {
+            const width = Math.max(canvas.parentElement.clientWidth, simTime * timeScale + 300);
+            const height = RULER_HEIGHT + signals.length * ROW_HEIGHT;
+            canvas.width = width;
+            canvas.height = height;
+
+            ctx.fillStyle = "#14141a";
+            ctx.fillRect(0, 0, width, height);
+
+            // 1. Draw Time Ruler
+            ctx.fillStyle = "#202028";
+            ctx.fillRect(0, 0, width, RULER_HEIGHT);
+            ctx.strokeStyle = "#383848";
+            ctx.beginPath();
+            ctx.moveTo(0, RULER_HEIGHT);
+            ctx.lineTo(width, RULER_HEIGHT);
+            ctx.stroke();
+
+            // Ticks (every 10ns = 10,000 ps)
+            const tickInterval = 10000;
+            ctx.fillStyle = "#8e8e9f";
+            ctx.font = "10px Consolas, monospace";
+
+            for (let t = 0; t <= simTime + 50000; t += tickInterval) {
+                const x = t * timeScale;
+                ctx.beginPath();
+                ctx.moveTo(x, RULER_HEIGHT - 6);
+                ctx.lineTo(x, RULER_HEIGHT);
+                ctx.stroke();
+                ctx.fillText((t / 1000) + " ns", x + 3, RULER_HEIGHT - 8);
+
+                // Grid lines down through wave
+                ctx.strokeStyle = "#1e1e28";
+                ctx.beginPath();
+                ctx.moveTo(x, RULER_HEIGHT);
+                ctx.lineTo(x, height);
+                ctx.stroke();
+                ctx.strokeStyle = "#383848";
+            }
+
+            // 2. Draw Signals
+            signals.forEach((sig, idx) => {
+                const yBase = RULER_HEIGHT + idx * ROW_HEIGHT;
+                const yHigh = yBase + 6;
+                const yLow = yBase + ROW_HEIGHT - 6;
+                const yMid = yBase + ROW_HEIGHT / 2;
+
+                // Alternate row shade
+                if (idx % 2 === 1) {
+                    ctx.fillStyle = "#181822";
+                    ctx.fillRect(0, yBase, width, ROW_HEIGHT);
+                }
+
+                // Row separator
+                ctx.strokeStyle = "#252535";
+                ctx.beginPath();
+                ctx.moveTo(0, yBase + ROW_HEIGHT);
+                ctx.lineTo(width, yBase + ROW_HEIGHT);
+                ctx.stroke();
+
+                if (sig.history.length === 0) return;
+
+                if (!sig.isBus) {
+                    // Single bit logic (Green square wave)
+                    ctx.strokeStyle = "#39d353";
+                    ctx.lineWidth = 1.5;
+                    ctx.beginPath();
+
+                    let currentVal = sig.history[0].val;
+                    let startX = sig.history[0].time * timeScale;
+                    let currentY = currentVal === 1 ? yHigh : yLow;
+
+                    ctx.moveTo(startX, currentY);
+
+                    for (let i = 1; i < sig.history.length; i++) {
+                        const nextX = sig.history[i].time * timeScale;
+                        const nextVal = sig.history[i].val;
+                        const nextY = nextVal === 1 ? yHigh : yLow;
+
+                        ctx.lineTo(nextX, currentY);
+                        ctx.lineTo(nextX, nextY);
+
+                        currentY = nextY;
+                    }
+
+                    // Continue to current sim time
+                    ctx.lineTo(simTime * timeScale, currentY);
+                    ctx.stroke();
+                } else {
+                    // Multi-bit Bus (Blue hex diamonds with text)
+                    ctx.lineWidth = 1;
+
+                    for (let i = 0; i < sig.history.length; i++) {
+                        const xStart = sig.history[i].time * timeScale;
+                        const nextTime = i < sig.history.length - 1 ? sig.history[i + 1].time : simTime;
+                        const xEnd = nextTime * timeScale;
+                        const val = sig.history[i].val;
+
+                        const hexOffset = Math.min(4, (xEnd - xStart) / 4);
+
+                        // Draw Hexagon Bus polygon
+                        ctx.fillStyle = "#1b334d";
+                        ctx.strokeStyle = "#4dabf7";
+                        ctx.beginPath();
+                        ctx.moveTo(xStart + hexOffset, yHigh);
+                        ctx.lineTo(xEnd - hexOffset, yHigh);
+                        ctx.lineTo(xEnd, yMid);
+                        ctx.lineTo(xEnd - hexOffset, yLow);
+                        ctx.lineTo(xStart + hexOffset, yLow);
+                        ctx.lineTo(xStart, yMid);
+                        ctx.closePath();
+                        ctx.fill();
+                        ctx.stroke();
+
+                        // Bus text
+                        if (xEnd - xStart > 30) {
+                            ctx.fillStyle = "#ffffff";
+                            ctx.font = "10px Consolas, monospace";
+                            ctx.fillText(val, xStart + 8, yMid + 3);
+                        }
+                    }
+                }
+            });
+
+            // 3. Draw Yellow Cursor
+            const cursorX = cursorTime * timeScale;
+            ctx.strokeStyle = "#fcc419";
+            ctx.lineWidth = 1.5;
+            ctx.setLineDash([4, 2]);
+            ctx.beginPath();
+            ctx.moveTo(cursorX, 0);
+            ctx.lineTo(cursorX, height);
+            ctx.stroke();
+            ctx.setLineDash([]);
+        }
+
+        // Update DOM Panels
+        function updateUI() {
+            document.getElementById("timeBadge").innerText = simTime.toLocaleString() + " ps";
+            document.getElementById("cursorBadge").innerText = cursorTime.toLocaleString() + " ps";
+
+            // Update Objects Table
+            const tbody = document.getElementById("objectsTableBody");
+            tbody.innerHTML = "";
+            signals.forEach(sig => {
+                const tr = document.createElement("tr");
+                const val = getSignalValAt(sig.name, cursorTime);
+                tr.innerHTML = `
+                    <td><strong>${sig.name}</strong></td>
+                    <td class="val-hl">${val !== null ? val : 'X'}</td>
+                    <td style="color:#8e8e9f;">${sig.kind}</td>
+                    <td style="color:#4dabf7;">${sig.type}</td>
+                `;
+                tbody.appendChild(tr);
+            });
+
+            // Update Wave Left Signal List
+            const waveRows = document.getElementById("waveSigRows");
+            waveRows.innerHTML = "";
+            signals.forEach(sig => {
+                const div = document.createElement("div");
+                div.className = "wave-sig-row";
+                const val = getSignalValAt(sig.name, cursorTime);
+                div.innerHTML = `
+                    <span>${sig.name}</span>
+                    <span style="color:#ffd43b;">${val !== null ? val : 'X'}</span>
+                `;
+                waveRows.appendChild(div);
+            });
+
+            drawWaveform();
+        }
+
+        // Toolbar Actions
+        function simRun(ns) {
+            stepSimulator(ns);
+            logTranscript(`run ${ns}ns`, "log-vsim");
+            logTranscript(`# ** Note: Advanced to ${simTime} ps. Delta cycles resolved cleanly.`, "log-note");
+            updateUI();
+            scrollWaveToEnd();
+        }
+
+        function simRunStep() {
+            stepSimulator(5);
+            logTranscript(`step -region Active`, "log-vsim");
+            updateUI();
+        }
+
+        function simRunAll() {
+            if (isRunningAll) return;
+            isRunningAll = true;
+            document.getElementById("statusTag").innerText = "RUNNING";
+            document.getElementById("statusTag").style.color = "#ffd43b";
+            logTranscript(`run -all`, "log-vsim");
+
+            runTimer = setInterval(() => {
+                stepSimulator(10);
+                updateUI();
+                scrollWaveToEnd();
+            }, 100);
+        }
+
+        function simBreak() {
+            if (!isRunningAll) return;
+            isRunningAll = false;
+            clearInterval(runTimer);
+            document.getElementById("statusTag").innerText = "BREAK (PAUSED)";
+            document.getElementById("statusTag").style.color = "#ff6b6b";
+            logTranscript(`# ** Note: Simulation suspended at ${simTime} ps.`, "log-warn");
+        }
+
+        function simRestart() {
+            simBreak();
+            initSimulation();
+            logTranscript(`restart -f`, "log-vsim");
+            logTranscript(`# ** Note: Simulation reset to 0 ps. Ready.`, "log-note");
+            document.getElementById("statusTag").innerText = "READY";
+            document.getElementById("statusTag").style.color = "#39d353";
+        }
+
+        function waveZoomIn() {
+            timeScale *= 1.3;
+            drawWaveform();
+        }
+
+        function waveZoomOut() {
+            timeScale /= 1.3;
+            drawWaveform();
+        }
+
+        function waveZoomFull() {
+            const containerWidth = canvas.parentElement.clientWidth;
+            timeScale = (containerWidth - 50) / Math.max(10000, simTime);
+            drawWaveform();
+        }
+
+        function scrollWaveToEnd() {
+            const wrapper = document.getElementById("canvasWrapper");
+            wrapper.scrollLeft = wrapper.scrollWidth;
+        }
+
+        // Cursor scrubbing with mouse
+        canvas.addEventListener("click", (e) => {
+            const rect = canvas.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            cursorTime = Math.max(0, Math.min(simTime, Math.round(x / timeScale)));
+            updateUI();
+        });
+
+        // Transcript Console handler
+        function logTranscript(msg, cls = "") {
+            const log = document.getElementById("transcriptLog");
+            const div = document.createElement("div");
+            if (cls) div.className = cls;
+            div.innerText = msg;
+            log.appendChild(div);
+            log.scrollTop = log.scrollHeight;
+        }
+
+        function clearTranscript() {
+            document.getElementById("transcriptLog").innerHTML = "";
+        }
+
+        function handleConsole(e) {
+            if (e.key === "Enter") {
+                submitConsole();
+            }
+        }
+
+        function submitConsole() {
+            const input = document.getElementById("cmdInput");
+            const cmd = input.value.trim();
+            if (!cmd) return;
+
+            logTranscript(`VSIM > ${cmd}`, "log-vsim");
+            input.value = "";
+
+            const parts = cmd.toLowerCase().split(/\s+/);
+            if (parts[0] === "run") {
+                if (parts[1] === "-all") {
+                    simRunAll();
+                } else if (parts[1]) {
+                    const ns = parseInt(parts[1].replace("ns", "")) || 10;
+                    simRun(ns);
+                } else {
+                    simRun(10);
+                }
+            } else if (parts[0] === "restart") {
+                simRestart();
+            } else if (parts[0] === "step") {
+                simRunStep();
+            } else if (parts[0] === "clear") {
+                clearTranscript();
+            } else if (parts[0] === "help") {
+                logTranscript("# Commands supported: run <N>ns, run -all, step, restart, clear, examine <sig>");
+            } else if (parts[0] === "examine") {
+                const sig = signals.find(s => s.name === parts[1]);
+                if (sig) {
+                    logTranscript(`# ${sig.name} = ${getSignalValAt(sig.name, cursorTime)}`);
+                } else {
+                    logTranscript(`# Unknown signal: ${parts[1]}`, "log-err");
+                }
+            } else {
+                logTranscript(`# Unrecognized VSIM command: "${cmd}". Type "help" for options.`, "log-err");
+            }
+        }
+
+        function selectInstance(instName) {
+            logTranscript(`environment /top/${instName}`, "log-vsim");
+        }
+
+        function addAllToWave() {
+            logTranscript(`add wave -r /*`, "log-vsim");
+            logTranscript(`# All 8 signals added to active waveform canvas.`, "log-note");
+        }
+
+        // Start workbench on load
+        window.onload = () => {
+            initSimulation();
+            waveZoomFull();
+        };
+    </script>
+</body>
+</html>

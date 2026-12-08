@@ -1,0 +1,92 @@
+name: Photon-EDA Unified CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  rust-workspace:
+    name: Rust Build & Test (Windows)
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo registry and target
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}
+
+      - name: Check core unified crates
+        run: cargo check -p photon_eda_project -p electro_photonic_bridge -p unified_shell -p diff_photonic_pyo3 -p pennylane_rust
+
+      - name: Run workspace unit & integration tests
+        run: cargo test --workspace
+
+      - name: Build release binaries and native C-ABI libraries
+        run: cargo build --release -p unified_shell -p sim_cli -p diff_photonic_pyo3 -p pennylane_rust
+
+      - name: Smoke-test unified Photon-EDA CLI workflows
+        shell: pwsh
+        run: |
+          .\target\release\photon_eda.exe run examples\photonic_qpu_with_cmos_driver\photon_eda.toml
+          .\target\release\photon_eda.exe verify examples\photonic_qpu_with_cmos_driver\photon_eda.toml
+          .\target\release\photon_eda.exe verify-qpu qft4 out_ci/qft4
+          .\target\release\photon_eda.exe verify-qpu qft8 out_ci/qft8
+          .\target\release\photon_eda.exe signoff qft4 out_ci/signoff
+          .\target\release\photon_eda.exe research all out_ci/research_report.json
+
+      - name: Smoke-test gate-level script auto-detection & 3-arg GLS execution
+        shell: cmd
+        run: |
+          call scripts\detect_simulator.bat
+          call scripts\run_gate_level_sim.bat tests\fixtures\gls_smoke_pdk.v tests\fixtures\gls_smoke_netlist.v tests\fixtures\gls_smoke.sdf
+
+  python-sdk:
+    name: Python Unified SDK & Packaging Tests
+    needs: rust-workspace
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Restore Cargo target cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build release native Python C-ABI DLLs
+        run: cargo build --release -p diff_photonic_pyo3 -p pennylane_rust
+
+      - name: Install unified Python package and test dependencies
+        run: pip install -e .[test]
+
+      - name: Verify unified imports across src and python packages
+        run: python -c "import diff_photonic_eda, diff_photonic, photon_eda; print('Unified Python imports OK:', photon_eda.native_version())"
+
+      - name: Run unified bridge and Python test suites
+        run: pytest tests/test_unified_python_bridge.py -v

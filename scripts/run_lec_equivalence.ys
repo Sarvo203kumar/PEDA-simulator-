@@ -1,0 +1,42 @@
+# ==============================================================================
+# Script: run_lec_equivalence.ys
+# Purpose: Formal Logical Equivalence Checking (LEC) between Golden RTL
+#          and Synthesized Gate Netlist using Yosys.
+#
+# Usage:
+#   yosys scripts/run_lec_equivalence.ys
+# ==============================================================================
+
+echo on
+
+# 1. Load Golden RTL Design
+read_verilog -sv src/chip_top.v
+hierarchy -check -top chip_top
+proc
+flatten
+splitnets -ports
+design -stash golden
+
+# 2. Load Synthesized Gate-Level Netlist & PDK Models
+read_verilog -sv gate_netlist/chip_top_synth.v
+hierarchy -check -top chip_top
+proc
+flatten
+splitnets -ports
+design -stash gate
+
+# 3. Create Equivalence Miter
+design -copy-from golden -as golden chip_top
+design -copy-from gate   -as gate   chip_top
+equiv_make golden gate miter
+
+# 4. Prove Logical Equivalence
+hierarchy -top miter
+opt_clean -purge
+equiv_simple -seq 5
+equiv_induct
+equiv_status -assert
+
+# If this line is reached without assertion error, the designs are 100% equivalent!
+log [SUCCESS] Formal Logical Equivalence Verified: Golden RTL == Synthesized Netlist.
+

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "S3_T2SCALE_001",
+    "pillar": "tier2_scaling",
+    "domain": "qubit",
+    "scale_tag": "t2_qubit_19q_ghz_rot",
+    "sim_calls": 1,
+    "expected": 0.478272235078077,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_001.py"
+  },
+  {
+    "id": "S3_T2SCALE_002",
+    "pillar": "tier2_scaling",
+    "domain": "qubit",
+    "scale_tag": "t2_qubit_19q_ring_entangle",
+    "sim_calls": 1,
+    "expected": 0.42187401750680104,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_002.py"
+  },
+  {
+    "id": "S3_T2SCALE_003",
+    "pillar": "tier2_scaling",
+    "domain": "qubit",
+    "scale_tag": "t2_qubit_20q_ghz_rot",
+    "sim_calls": 1,
+    "expected": 0.478272235078077,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_003.py"
+  },
+  {
+    "id": "S3_T2SCALE_004",
+    "pillar": "tier2_scaling",
+    "domain": "qubit",
+    "scale_tag": "t2_qubit_20q_ring_entangle",
+    "sim_calls": 1,
+    "expected": 0.30143370346342924,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_004.py"
+  },
+  {
+    "id": "S3_T2SCALE_005",
+    "pillar": "tier2_scaling",
+    "domain": "qubit",
+    "scale_tag": "t2_qubit_21q_ghz_rot",
+    "sim_calls": 1,
+    "expected": 0.478272235078077,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_005.py"
+  },
+  {
+    "id": "S3_T2SCALE_006",
+    "pillar": "tier2_scaling",
+    "domain": "cv_gaussian",
+    "scale_tag": "t2_cvg_96m",
+    "sim_calls": 1,
+    "expected": 0.24657996113082448,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_006.py"
+  },
+  {
+    "id": "S3_T2SCALE_007",
+    "pillar": "tier2_scaling",
+    "domain": "cv_gaussian",
+    "scale_tag": "t2_cvg_128m",
+    "sim_calls": 1,
+    "expected": 0.9999999999999883,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_007.py"
+  },
+  {
+    "id": "S3_T2SCALE_008",
+    "pillar": "tier2_scaling",
+    "domain": "cv_gaussian",
+    "scale_tag": "t2_cvg_160m",
+    "sim_calls": 1,
+    "expected": 0.1092080685677117,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_008.py"
+  },
+  {
+    "id": "S3_T2SCALE_009",
+    "pillar": "tier2_scaling",
+    "domain": "cv_gaussian",
+    "scale_tag": "t2_cvg_192m",
+    "sim_calls": 1,
+    "expected": 0.9999999999999808,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_009.py"
+  },
+  {
+    "id": "S3_T2SCALE_010",
+    "pillar": "tier2_scaling",
+    "domain": "cv_gaussian",
+    "scale_tag": "t2_cvg_256m",
+    "sim_calls": 1,
+    "expected": 0.999999999999975,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_010.py"
+  },
+  {
+    "id": "S3_T2SCALE_011",
+    "pillar": "tier2_scaling",
+    "domain": "dv_loqc",
+    "scale_tag": "t2_loqc_12m_10p",
+    "sim_calls": 1,
+    "expected": 8.114449467386419e-07,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_011.py"
+  },
+  {
+    "id": "S3_T2SCALE_012",
+    "pillar": "tier2_scaling",
+    "domain": "dv_loqc",
+    "scale_tag": "t2_loqc_13m_10p",
+    "sim_calls": 1,
+    "expected": 1.240537820317942e-06,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_012.py"
+  },
+  {
+    "id": "S3_T2SCALE_013",
+    "pillar": "tier2_scaling",
+    "domain": "dv_loqc",
+    "scale_tag": "t2_loqc_14m_11p",
+    "sim_calls": 1,
+    "expected": 5.820847895631543e-07,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_013.py"
+  },
+  {
+    "id": "S3_T2SCALE_014",
+    "pillar": "tier2_scaling",
+    "domain": "dv_loqc",
+    "scale_tag": "t2_loqc_15m_11p",
+    "sim_calls": 1,
+    "expected": 3.7346807966847754e-07,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_014.py"
+  },
+  {
+    "id": "S3_T2SCALE_015",
+    "pillar": "tier2_scaling",
+    "domain": "dv_loqc",
+    "scale_tag": "t2_loqc_16m_12p",
+    "sim_calls": 1,
+    "expected": 3.6799314388250255e-08,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_015.py"
+  },
+  {
+    "id": "S3_T2SCALE_016",
+    "pillar": "tier2_scaling",
+    "domain": "cv_fock",
+    "scale_tag": "t2_fock_1m_c64",
+    "sim_calls": 1,
+    "expected": 4.845916151334251,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_016.py"
+  },
+  {
+    "id": "S3_T2SCALE_017",
+    "pillar": "tier2_scaling",
+    "domain": "cv_fock",
+    "scale_tag": "t2_fock_1m_c80",
+    "sim_calls": 1,
+    "expected": -0.057585746565595564,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_017.py"
+  },
+  {
+    "id": "S3_T2SCALE_018",
+    "pillar": "tier2_scaling",
+    "domain": "cv_fock",
+    "scale_tag": "t2_fock_1m_c96",
+    "sim_calls": 1,
+    "expected": 4.447327852540333,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_018.py"
+  },
+  {
+    "id": "S3_T2SCALE_019",
+    "pillar": "tier2_scaling",
+    "domain": "cv_fock",
+    "scale_tag": "t2_fock_2m_c11",
+    "sim_calls": 1,
+    "expected": 0.03782756878596007,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_019.py"
+  },
+  {
+    "id": "S3_T2SCALE_020",
+    "pillar": "tier2_scaling",
+    "domain": "cv_fock",
+    "scale_tag": "t2_fock_2m_c12",
+    "sim_calls": 1,
+    "expected": 1.836323381378611,
+    "file": "stage3_tests/01_tier2_extreme_scaling/test_s3_t2scale_020.py"
+  },
+  {
+    "id": "S3_BATCH_001",
+    "pillar": "batch_throughput",
+    "domain": "cv_gaussian",
+    "scale_tag": "batch_cvg_2m_x50",
+    "sim_calls": 50,
+    "expected": 0.22404075239663918,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_001.py"
+  },
+  {
+    "id": "S3_BATCH_002",
+    "pillar": "batch_throughput",
+    "domain": "cv_gaussian",
+    "scale_tag": "batch_cvg_2m_x100",
+    "sim_calls": 100,
+    "expected": 0.22404075239663943,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_002.py"
+  },
+  {
+    "id": "S3_BATCH_003",
+    "pillar": "batch_throughput",
+    "domain": "cv_gaussian",
+    "scale_tag": "batch_cvg_2m_x150",
+    "sim_calls": 150,
+    "expected": 0.22404075239663948,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_003.py"
+  },
+  {
+    "id": "S3_BATCH_004",
+    "pillar": "batch_throughput",
+    "domain": "cv_gaussian",
+    "scale_tag": "batch_cvg_2m_x200",
+    "sim_calls": 200,
+    "expected": 0.22404075239663954,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_004.py"
+  },
+  {
+    "id": "S3_BATCH_005",
+    "pillar": "batch_throughput",
+    "domain": "cv_gaussian",
+    "scale_tag": "batch_cvg_8m_x100",
+    "sim_calls": 100,
+    "expected": 0.04648506486554271,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_005.py"
+  },
+  {
+    "id": "S3_BATCH_006",
+    "pillar": "batch_throughput",
+    "domain": "cv_fock",
+    "scale_tag": "batch_fock_1m_x25",
+    "sim_calls": 25,
+    "expected": 0.7689719453436483,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_006.py"
+  },
+  {
+    "id": "S3_BATCH_007",
+    "pillar": "batch_throughput",
+    "domain": "cv_fock",
+    "scale_tag": "batch_fock_1m_x40",
+    "sim_calls": 40,
+    "expected": 0.7623666125972168,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_007.py"
+  },
+  {
+    "id": "S3_BATCH_008",
+    "pillar": "batch_throughput",
+    "domain": "cv_fock",
+    "scale_tag": "batch_fock_1m_x60",
+    "sim_calls": 60,
+    "expected": 0.7586970197036667,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_008.py"
+  },
+  {
+    "id": "S3_BATCH_009",
+    "pillar": "batch_throughput",
+    "domain": "cv_fock",
+    "scale_tag": "batch_fock_1m_x80",
+    "sim_calls": 80,
+    "expected": 0.7568622306510677,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_009.py"
+  },
+  {
+    "id": "S3_BATCH_010",
+    "pillar": "batch_throughput",
+    "domain": "cv_fock",
+    "scale_tag": "batch_fock_2m_hom_x30",
+    "sim_calls": 30,
+    "expected": 0.2500000093953664,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_010.py"
+  },
+  {
+    "id": "S3_BATCH_011",
+    "pillar": "batch_throughput",
+    "domain": "dv_loqc",
+    "scale_tag": "batch_loqc_hom_x50",
+    "sim_calls": 50,
+    "expected": 0.49999998871981055,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_011.py"
+  },
+  {
+    "id": "S3_BATCH_012",
+    "pillar": "batch_throughput",
+    "domain": "dv_loqc",
+    "scale_tag": "batch_loqc_hom_x100",
+    "sim_calls": 100,
+    "expected": 0.499999993919686,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_012.py"
+  },
+  {
+    "id": "S3_BATCH_013",
+    "pillar": "batch_throughput",
+    "domain": "dv_loqc",
+    "scale_tag": "batch_loqc_hom_x150",
+    "sim_calls": 150,
+    "expected": 0.4999999952505965,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_013.py"
+  },
+  {
+    "id": "S3_BATCH_014",
+    "pillar": "batch_throughput",
+    "domain": "dv_loqc",
+    "scale_tag": "batch_loqc_hom_x200",
+    "sim_calls": 200,
+    "expected": 0.4999999962250754,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_014.py"
+  },
+  {
+    "id": "S3_BATCH_015",
+    "pillar": "batch_throughput",
+    "domain": "dv_loqc",
+    "scale_tag": "batch_loqc_clements4m_x80",
+    "sim_calls": 80,
+    "expected": 0.054419391359713784,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_015.py"
+  },
+  {
+    "id": "S3_BATCH_016",
+    "pillar": "batch_throughput",
+    "domain": "qubit",
+    "scale_tag": "batch_qubit_2q_x50",
+    "sim_calls": 50,
+    "expected": 1.993787410725645e-09,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_016.py"
+  },
+  {
+    "id": "S3_BATCH_017",
+    "pillar": "batch_throughput",
+    "domain": "qubit",
+    "scale_tag": "batch_qubit_3q_x100",
+    "sim_calls": 100,
+    "expected": 0.2999999932318855,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_017.py"
+  },
+  {
+    "id": "S3_BATCH_018",
+    "pillar": "batch_throughput",
+    "domain": "qubit",
+    "scale_tag": "batch_qubit_4q_x150",
+    "sim_calls": 150,
+    "expected": -5.5992824303056445e-09,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_018.py"
+  },
+  {
+    "id": "S3_BATCH_019",
+    "pillar": "batch_throughput",
+    "domain": "qubit",
+    "scale_tag": "batch_qubit_6q_x100",
+    "sim_calls": 100,
+    "expected": -9.860527906413452e-09,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_019.py"
+  },
+  {
+    "id": "S3_BATCH_020",
+    "pillar": "batch_throughput",
+    "domain": "qubit",
+    "scale_tag": "batch_qubit_8q_x50",
+    "sim_calls": 50,
+    "expected": -1.288663992182748e-08,
+    "file": "stage3_tests/02_batch_throughput_and_ffi/test_s3_batch_020.py"
+  },
+  {
+    "id": "S3_NOISE_001",
+    "pillar": "noise_and_mixed",
+    "domain": "qubit",
+    "scale_tag": "noise_qubit_ampdamp_g=0.2",
+    "sim_calls": 1,
+    "expected": 0.01823832522650065,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_001.py"
+  },
+  {
+    "id": "S3_NOISE_002",
+    "pillar": "noise_and_mixed",
+    "domain": "qubit",
+    "scale_tag": "noise_qubit_ampdamp_g=0.5",
+    "sim_calls": 1,
+    "expected": 0.24757695011166492,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_002.py"
+  },
+  {
+    "id": "S3_NOISE_003",
+    "pillar": "noise_and_mixed",
+    "domain": "qubit",
+    "scale_tag": "noise_qubit_ampdamp_g=0.8",
+    "sim_calls": 1,
+    "expected": 0.6525212599577774,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_003.py"
+  },
+  {
+    "id": "S3_NOISE_004",
+    "pillar": "noise_and_mixed",
+    "domain": "qubit",
+    "scale_tag": "noise_qubit_phasedamp_l=0.25",
+    "sim_calls": 1,
+    "expected": 0.8660254040835879,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_004.py"
+  },
+  {
+    "id": "S3_NOISE_005",
+    "pillar": "noise_and_mixed",
+    "domain": "qubit",
+    "scale_tag": "noise_qubit_phasedamp_l=0.65",
+    "sim_calls": 1,
+    "expected": 0.5916079786366014,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_005.py"
+  },
+  {
+    "id": "S3_NOISE_006",
+    "pillar": "noise_and_mixed",
+    "domain": "qubit",
+    "scale_tag": "noise_qubit_depolarizing_bell_p=0.24",
+    "sim_calls": 4,
+    "expected": 0.7599999999999998,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_006.py"
+  },
+  {
+    "id": "S3_NOISE_007",
+    "pillar": "noise_and_mixed",
+    "domain": "cv_gaussian",
+    "scale_tag": "noise_cvg_thermal_bath_nbar=0.5",
+    "sim_calls": 1,
+    "expected": 0.6931418777727787,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_007.py"
+  },
+  {
+    "id": "S3_NOISE_008",
+    "pillar": "noise_and_mixed",
+    "domain": "cv_gaussian",
+    "scale_tag": "noise_cvg_thermal_bath_nbar=1.5",
+    "sim_calls": 1,
+    "expected": 1.2395457454795749,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_008.py"
+  },
+  {
+    "id": "S3_NOISE_009",
+    "pillar": "noise_and_mixed",
+    "domain": "cv_gaussian",
+    "scale_tag": "noise_cvg_thermal_bath_nbar=3.0",
+    "sim_calls": 1,
+    "expected": 1.3928548829362204,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_009.py"
+  },
+  {
+    "id": "S3_NOISE_010",
+    "pillar": "noise_and_mixed",
+    "domain": "cv_gaussian",
+    "scale_tag": "noise_cvg_cascaded_loss_3.0dB",
+    "sim_calls": 1,
+    "expected": 0.5816584577061139,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_010.py"
+  },
+  {
+    "id": "S3_NOISE_011",
+    "pillar": "noise_and_mixed",
+    "domain": "cv_gaussian",
+    "scale_tag": "noise_cvg_cascaded_loss_6.0dB",
+    "sim_calls": 1,
+    "expected": 0.790332558288621,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_011.py"
+  },
+  {
+    "id": "S3_NOISE_012",
+    "pillar": "noise_and_mixed",
+    "domain": "dv_loqc",
+    "scale_tag": "noise_loqc_hom_indist=0.0",
+    "sim_calls": 5,
+    "expected": 0.49999999999999994,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_012.py"
+  },
+  {
+    "id": "S3_NOISE_013",
+    "pillar": "noise_and_mixed",
+    "domain": "dv_loqc",
+    "scale_tag": "noise_loqc_hom_indist=0.5",
+    "sim_calls": 5,
+    "expected": 0.37499999999999994,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_013.py"
+  },
+  {
+    "id": "S3_NOISE_014",
+    "pillar": "noise_and_mixed",
+    "domain": "dv_loqc",
+    "scale_tag": "noise_loqc_hom_indist=0.85",
+    "sim_calls": 5,
+    "expected": 0.13875,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_014.py"
+  },
+  {
+    "id": "S3_NOISE_015",
+    "pillar": "noise_and_mixed",
+    "domain": "dv_loqc",
+    "scale_tag": "noise_loqc_det_eta=0.85_dark=0.001",
+    "sim_calls": 6,
+    "expected": 0.40670500002412774,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_015.py"
+  },
+  {
+    "id": "S3_NOISE_016",
+    "pillar": "noise_and_mixed",
+    "domain": "dv_loqc",
+    "scale_tag": "noise_loqc_det_eta=0.6_dark=0.005",
+    "sim_calls": 6,
+    "expected": 0.3234000000195787,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_016.py"
+  },
+  {
+    "id": "S3_NOISE_017",
+    "pillar": "noise_and_mixed",
+    "domain": "cv_fock",
+    "scale_tag": "noise_fock_kerr_loss_0.5dB",
+    "sim_calls": 1,
+    "expected": 0.1804783132543857,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_017.py"
+  },
+  {
+    "id": "S3_NOISE_018",
+    "pillar": "noise_and_mixed",
+    "domain": "cv_fock",
+    "scale_tag": "noise_fock_kerr_loss_2.0dB",
+    "sim_calls": 1,
+    "expected": 0.0036671099703020626,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_018.py"
+  },
+  {
+    "id": "S3_NOISE_019",
+    "pillar": "noise_and_mixed",
+    "domain": "cv_fock",
+    "scale_tag": "noise_fock_kerr_loss_4.0dB",
+    "sim_calls": 1,
+    "expected": 0.08061670190079313,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_019.py"
+  },
+  {
+    "id": "S3_NOISE_020",
+    "pillar": "noise_and_mixed",
+    "domain": "cv_fock",
+    "scale_tag": "noise_fock_kerr_loss_6.0dB",
+    "sim_calls": 1,
+    "expected": 0.0023137899540278117,
+    "file": "stage3_tests/03_mixed_states_and_noise/test_s3_noise_020.py"
+  },
+  {
+    "id": "S3_TRAIN_001",
+    "pillar": "variational_training",
+    "domain": "qubit",
+    "scale_tag": "gradvec_qubit_6q_12p",
+    "sim_calls": 24,
+    "expected": 0.10151690964012808,
+    "file": "stage3_tests/04_variational_training/test_s3_train_001.py"
+  },
+  {
+    "id": "S3_TRAIN_002",
+    "pillar": "variational_training",
+    "domain": "qubit",
+    "scale_tag": "gradvec_qubit_6q_18p",
+    "sim_calls": 36,
+    "expected": 0.29313047477379833,
+    "file": "stage3_tests/04_variational_training/test_s3_train_002.py"
+  },
+  {
+    "id": "S3_TRAIN_003",
+    "pillar": "variational_training",
+    "domain": "qubit",
+    "scale_tag": "gradvec_qubit_8q_24p",
+    "sim_calls": 48,
+    "expected": 0.09041881972998828,
+    "file": "stage3_tests/04_variational_training/test_s3_train_003.py"
+  },
+  {
+    "id": "S3_TRAIN_004",
+    "pillar": "variational_training",
+    "domain": "dv_loqc",
+    "scale_tag": "gradvec_loqc_4m_12p",
+    "sim_calls": 24,
+    "expected": 0.2755769086179631,
+    "file": "stage3_tests/04_variational_training/test_s3_train_004.py"
+  },
+  {
+    "id": "S3_TRAIN_005",
+    "pillar": "variational_training",
+    "domain": "dv_loqc",
+    "scale_tag": "gradvec_loqc_4m_16p",
+    "sim_calls": 32,
+    "expected": 0.1866683117019969,
+    "file": "stage3_tests/04_variational_training/test_s3_train_005.py"
+  },
+  {
+    "id": "S3_TRAIN_006",
+    "pillar": "variational_training",
+    "domain": "dv_loqc",
+    "scale_tag": "gradvec_loqc_6m_24p",
+    "sim_calls": 48,
+    "expected": 0.12972162744508248,
+    "file": "stage3_tests/04_variational_training/test_s3_train_006.py"
+  },
+  {
+    "id": "S3_TRAIN_007",
+    "pillar": "variational_training",
+    "domain": "cv_gaussian",
+    "scale_tag": "gradvec_cvg_3m_12p",
+    "sim_calls": 24,
+    "expected": 0.6204273987838215,
+    "file": "stage3_tests/04_variational_training/test_s3_train_007.py"
+  },
+  {
+    "id": "S3_TRAIN_008",
+    "pillar": "variational_training",
+    "domain": "cv_gaussian",
+    "scale_tag": "gradvec_cvg_4m_16p",
+    "sim_calls": 32,
+    "expected": 1.3470245726369077,
+    "file": "stage3_tests/04_variational_training/test_s3_train_008.py"
+  },
+  {
+    "id": "S3_TRAIN_009",
+    "pillar": "variational_training",
+    "domain": "cv_gaussian",
+    "scale_tag": "gradvec_cvg_6m_24p",
+    "sim_calls": 48,
+    "expected": 1.1208226589937766,
+    "file": "stage3_tests/04_variational_training/test_s3_train_009.py"
+  },
+  {
+    "id": "S3_TRAIN_010",
+    "pillar": "variational_training",
+    "domain": "cv_fock",
+    "scale_tag": "gradvec_fock_1m_6p",
+    "sim_calls": 12,
+    "expected": 2.1941118038576377,
+    "file": "stage3_tests/04_variational_training/test_s3_train_010.py"
+  },
+  {
+    "id": "S3_TRAIN_011",
+    "pillar": "variational_training",
+    "domain": "cv_fock",
+    "scale_tag": "gradvec_fock_1m_8p",
+    "sim_calls": 16,
+    "expected": 1.0404933345040968,
+    "file": "stage3_tests/04_variational_training/test_s3_train_011.py"
+  },
+  {
+    "id": "S3_TRAIN_012",
+    "pillar": "variational_training",
+    "domain": "cv_fock",
+    "scale_tag": "gradvec_fock_2m_8p",
+    "sim_calls": 16,
+    "expected": 1.7450802300564403,
+    "file": "stage3_tests/04_variational_training/test_s3_train_012.py"
+  },
+  {
+    "id": "S3_TRAIN_013",
+    "pillar": "variational_training",
+    "domain": "qubit",
+    "scale_tag": "train_loop_qubit_vqe_2q",
+    "sim_calls": 34,
+    "expected": -1.6907458895429548,
+    "file": "stage3_tests/04_variational_training/test_s3_train_013.py"
+  },
+  {
+    "id": "S3_TRAIN_014",
+    "pillar": "variational_training",
+    "domain": "qubit",
+    "scale_tag": "train_loop_qubit_vqe_4q",
+    "sim_calls": 66,
+    "expected": -2.8170348786094186,
+    "file": "stage3_tests/04_variational_training/test_s3_train_014.py"
+  },
+  {
+    "id": "S3_TRAIN_015",
+    "pillar": "variational_training",
+    "domain": "dv_loqc",
+    "scale_tag": "train_loop_loqc_mzi_switch",
+    "sim_calls": 22,
+    "expected": 0.9941005114819261,
+    "file": "stage3_tests/04_variational_training/test_s3_train_015.py"
+  },
+  {
+    "id": "S3_TRAIN_016",
+    "pillar": "variational_training",
+    "domain": "dv_loqc",
+    "scale_tag": "train_loop_loqc_hom_bunch",
+    "sim_calls": 22,
+    "expected": 0.499999162791794,
+    "file": "stage3_tests/04_variational_training/test_s3_train_016.py"
+  },
+  {
+    "id": "S3_TRAIN_017",
+    "pillar": "variational_training",
+    "domain": "cv_gaussian",
+    "scale_tag": "train_loop_cvg_target_quadX",
+    "sim_calls": 42,
+    "expected": 1.3156961217565838e-08,
+    "file": "stage3_tests/04_variational_training/test_s3_train_017.py"
+  },
+  {
+    "id": "S3_TRAIN_018",
+    "pillar": "variational_training",
+    "domain": "cv_gaussian",
+    "scale_tag": "train_loop_cvg_bs_routing",
+    "sim_calls": 22,
+    "expected": 0.9984564815117545,
+    "file": "stage3_tests/04_variational_training/test_s3_train_018.py"
+  },
+  {
+    "id": "S3_TRAIN_019",
+    "pillar": "variational_training",
+    "domain": "cv_fock",
+    "scale_tag": "train_loop_fock_kerr_fock1",
+    "sim_calls": 34,
+    "expected": 0.619592366708985,
+    "file": "stage3_tests/04_variational_training/test_s3_train_019.py"
+  },
+  {
+    "id": "S3_TRAIN_020",
+    "pillar": "variational_training",
+    "domain": "cv_fock",
+    "scale_tag": "train_loop_fock_2m_hom",
+    "sim_calls": 18,
+    "expected": 0.4999999999999999,
+    "file": "stage3_tests/04_variational_training/test_s3_train_020.py"
+  },
+  {
+    "id": "S3_SHOT_001",
+    "pillar": "finite_shots",
+    "domain": "qubit",
+    "scale_tag": "shot_qubit_2q_chi2_1",
+    "sim_calls": 4,
+    "expected": 0.002626528999673021,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_001.py"
+  },
+  {
+    "id": "S3_SHOT_002",
+    "pillar": "finite_shots",
+    "domain": "qubit",
+    "scale_tag": "shot_qubit_2q_chi2_2",
+    "sim_calls": 4,
+    "expected": 0.0019734710003269772,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_002.py"
+  },
+  {
+    "id": "S3_SHOT_003",
+    "pillar": "finite_shots",
+    "domain": "qubit",
+    "scale_tag": "shot_qubit_3q_chi2_3",
+    "sim_calls": 8,
+    "expected": 0.005396972675425062,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_003.py"
+  },
+  {
+    "id": "S3_SHOT_004",
+    "pillar": "finite_shots",
+    "domain": "qubit",
+    "scale_tag": "shot_qubit_3q_chi2_4",
+    "sim_calls": 8,
+    "expected": 0.01060252587524858,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_004.py"
+  },
+  {
+    "id": "S3_SHOT_005",
+    "pillar": "finite_shots",
+    "domain": "qubit",
+    "scale_tag": "shot_qubit_4q_chi2_5",
+    "sim_calls": 16,
+    "expected": 0.011165326897201221,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_005.py"
+  },
+  {
+    "id": "S3_SHOT_006",
+    "pillar": "finite_shots",
+    "domain": "dv_loqc",
+    "scale_tag": "shot_loqc_2m_2p_chi2_1",
+    "sim_calls": 3,
+    "expected": 0.0007475930525820684,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_006.py"
+  },
+  {
+    "id": "S3_SHOT_007",
+    "pillar": "finite_shots",
+    "domain": "dv_loqc",
+    "scale_tag": "shot_loqc_3m_2p_chi2_2",
+    "sim_calls": 6,
+    "expected": 0.004583866447973806,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_007.py"
+  },
+  {
+    "id": "S3_SHOT_008",
+    "pillar": "finite_shots",
+    "domain": "dv_loqc",
+    "scale_tag": "shot_loqc_3m_3p_chi2_3",
+    "sim_calls": 10,
+    "expected": 0.008218436103962676,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_008.py"
+  },
+  {
+    "id": "S3_SHOT_009",
+    "pillar": "finite_shots",
+    "domain": "dv_loqc",
+    "scale_tag": "shot_loqc_4m_2p_chi2_4",
+    "sim_calls": 10,
+    "expected": 0.009798045400016336,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_009.py"
+  },
+  {
+    "id": "S3_SHOT_010",
+    "pillar": "finite_shots",
+    "domain": "dv_loqc",
+    "scale_tag": "shot_loqc_4m_2p_chi2_5",
+    "sim_calls": 10,
+    "expected": 0.010036166212989407,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_010.py"
+  },
+  {
+    "id": "S3_SHOT_011",
+    "pillar": "finite_shots",
+    "domain": "cv_gaussian",
+    "scale_tag": "shot_cvg_homodyne_100k_1",
+    "sim_calls": 2,
+    "expected": 0.7541068483845133,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_011.py"
+  },
+  {
+    "id": "S3_SHOT_012",
+    "pillar": "finite_shots",
+    "domain": "cv_gaussian",
+    "scale_tag": "shot_cvg_homodyne_100k_2",
+    "sim_calls": 2,
+    "expected": 0.16330582165709756,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_012.py"
+  },
+  {
+    "id": "S3_SHOT_013",
+    "pillar": "finite_shots",
+    "domain": "cv_gaussian",
+    "scale_tag": "shot_cvg_homodyne_100k_3",
+    "sim_calls": 2,
+    "expected": 0.4736713662616118,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_013.py"
+  },
+  {
+    "id": "S3_SHOT_014",
+    "pillar": "finite_shots",
+    "domain": "cv_gaussian",
+    "scale_tag": "shot_cvg_homodyne_100k_4",
+    "sim_calls": 2,
+    "expected": 0.43452372135785067,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_014.py"
+  },
+  {
+    "id": "S3_SHOT_015",
+    "pillar": "finite_shots",
+    "domain": "cv_gaussian",
+    "scale_tag": "shot_cvg_homodyne_100k_5",
+    "sim_calls": 2,
+    "expected": 0.8972717136309717,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_015.py"
+  },
+  {
+    "id": "S3_SHOT_016",
+    "pillar": "finite_shots",
+    "domain": "cv_fock",
+    "scale_tag": "shot_fock_pnr_chi2_1",
+    "sim_calls": 10,
+    "expected": 0.004140027629535127,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_016.py"
+  },
+  {
+    "id": "S3_SHOT_017",
+    "pillar": "finite_shots",
+    "domain": "cv_fock",
+    "scale_tag": "shot_fock_pnr_chi2_2",
+    "sim_calls": 10,
+    "expected": 0.004616140690045867,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_017.py"
+  },
+  {
+    "id": "S3_SHOT_018",
+    "pillar": "finite_shots",
+    "domain": "cv_fock",
+    "scale_tag": "shot_fock_pnr_chi2_3",
+    "sim_calls": 10,
+    "expected": 0.0013704668929121525,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_018.py"
+  },
+  {
+    "id": "S3_SHOT_019",
+    "pillar": "finite_shots",
+    "domain": "cv_fock",
+    "scale_tag": "shot_fock_pnr_chi2_4",
+    "sim_calls": 10,
+    "expected": 0.0035602089661313143,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_019.py"
+  },
+  {
+    "id": "S3_SHOT_020",
+    "pillar": "finite_shots",
+    "domain": "cv_fock",
+    "scale_tag": "shot_fock_pnr_chi2_5",
+    "sim_calls": 10,
+    "expected": 0.003814942271472817,
+    "file": "stage3_tests/05_finite_shot_and_chisquare/test_s3_shot_020.py"
+  }
+]

@@ -1,0 +1,15 @@
+[package]
+name = "diff_photonic_circuit"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Differentiable Photonic Circuit Simulator (Schur MNA, Adjoint VJP, SVEA Baseband Envelope)"
+
+[dependencies]
+diff_photonic_core = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

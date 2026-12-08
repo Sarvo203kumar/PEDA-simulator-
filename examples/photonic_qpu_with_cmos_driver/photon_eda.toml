@@ -1,0 +1,39 @@
+[project]
+name = "photonic_qpu_with_cmos_driver"
+version = "0.1.0"
+description = "2-mode thermo-optic MZI photonic QPU driven by 16-bit CMOS DAC HDL controller"
+
+[hdl]
+top_module = "dac_driver_top"
+sources = ["examples/photonic_qpu_with_cmos_driver/dac_driver_top.sv"]
+work_library = "work"
+timescale = "1ns/1ps"
+max_delta = 10000
+max_active = 100000
+
+[photonic]
+circuit = "examples/photonic_qpu_with_cmos_driver/mzi_mesh.json"
+pdk = "aim_photonics_220nm"
+target_wavelength_nm = 1550.0
+num_modes = 2
+heater_p_pi_w = 0.020
+heater_resistance_ohm = 100.0
+dac_bits = 16
+dac_vref_v = 5.0
+
+[physical]
+gdsii_output = "output/photonic_qpu_driver.gds"
+oasis_output = "output/photonic_qpu_driver.oas"
+drc_rules = "aim_photonics_220nm"
+
+[bridge]
+coupling_mode = "event_driven"
+interval_fs = 1000000
+thermal_crosstalk_coeff = 0.05
+detector_efficiency = 0.95
+detector_dark_prob = 0.000001
+bindings = [
+    { hdl_net = "dac_driver_top.heater_dac_0", photonic_heater = 0 },
+    { hdl_net = "dac_driver_top.heater_dac_1", photonic_heater = 1 },
+    { hdl_net = "dac_driver_top.det_out_0", photonic_detector = 0 }
+]

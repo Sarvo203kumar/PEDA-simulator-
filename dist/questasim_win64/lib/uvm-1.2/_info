@@ -1,0 +1,6 @@
+; QuestaSim Pure Rust Library Manifest
+Library = uvm-1.2
+Version = 10.4e-rust
+Created = 2026-11-20 12:00:00 UTC
+[DesignUnits]
+uvm_pkg|package|lib/src/uvm-1.2/uvm_pkg.sv|2026-11-20 12:00:00 UTC|0|0|0

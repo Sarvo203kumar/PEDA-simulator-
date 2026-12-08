@@ -1,0 +1,25 @@
+[package]
+name = "photonic_qpu"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Pure Rust Native Photonic Quantum Processor Simulator, Gate Library, and GDSII Compiler"
+
+[dependencies]
+rayon = { workspace = true, optional = true }
+
+[features]
+default = []
+parallel = ["dep:rayon"]
+
+[[bin]]
+name = "photonic_qpu"
+path = "src/main.rs"
+
+[lib]
+name = "photonic_qpu"
+path = "src/lib.rs"
+
+[lints]
+workspace = true

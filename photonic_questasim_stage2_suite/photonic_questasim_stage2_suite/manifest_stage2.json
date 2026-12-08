@@ -1,0 +1,962 @@
+[
+  {
+    "id": "S2_SVA_001",
+    "pillar": "invariants",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_heisenberg_r=0.6",
+    "expected": 0.9999999999999997,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_001.py"
+  },
+  {
+    "id": "S2_SVA_002",
+    "pillar": "invariants",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_heisenberg_r=1.2",
+    "expected": 1.0000000000000002,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_002.py"
+  },
+  {
+    "id": "S2_SVA_003",
+    "pillar": "invariants",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_heisenberg_r=2.0",
+    "expected": 0.9999999999999976,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_003.py"
+  },
+  {
+    "id": "S2_SVA_004",
+    "pillar": "invariants",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_heisenberg_r=2.8",
+    "expected": 1.000000000000014,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_004.py"
+  },
+  {
+    "id": "S2_SVA_005",
+    "pillar": "invariants",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_purity_4m",
+    "expected": 0.9999999999999987,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_005.py"
+  },
+  {
+    "id": "S2_SVA_006",
+    "pillar": "invariants",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_purity_8m",
+    "expected": 0.9999999999999996,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_006.py"
+  },
+  {
+    "id": "S2_SVA_007",
+    "pillar": "invariants",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_purity_16m",
+    "expected": 0.9999999999999992,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_007.py"
+  },
+  {
+    "id": "S2_SVA_008",
+    "pillar": "invariants",
+    "domain": "cv_fock",
+    "scale_tag": "fock_norm_kerr_c16",
+    "expected": 1.0,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_008.py"
+  },
+  {
+    "id": "S2_SVA_009",
+    "pillar": "invariants",
+    "domain": "cv_fock",
+    "scale_tag": "fock_norm_cubic_c18",
+    "expected": 0.999999999999999,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_009.py"
+  },
+  {
+    "id": "S2_SVA_010",
+    "pillar": "invariants",
+    "domain": "cv_fock",
+    "scale_tag": "fock_norm_crosskerr_2m",
+    "expected": 0.9999999999999994,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_010.py"
+  },
+  {
+    "id": "S2_SVA_011",
+    "pillar": "invariants",
+    "domain": "cv_fock",
+    "scale_tag": "fock_n_conserve_1_1",
+    "expected": 2.0,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_011.py"
+  },
+  {
+    "id": "S2_SVA_012",
+    "pillar": "invariants",
+    "domain": "cv_fock",
+    "scale_tag": "fock_n_conserve_2_1",
+    "expected": 3.0,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_012.py"
+  },
+  {
+    "id": "S2_SVA_013",
+    "pillar": "invariants",
+    "domain": "cv_fock",
+    "scale_tag": "fock_n_conserve_2_2",
+    "expected": 4.0,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_013.py"
+  },
+  {
+    "id": "S2_SVA_014",
+    "pillar": "invariants",
+    "domain": "dv_loqc",
+    "scale_tag": "loqc_sum1_2m_3p",
+    "expected": 1.0000000002913216,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_014.py"
+  },
+  {
+    "id": "S2_SVA_015",
+    "pillar": "invariants",
+    "domain": "dv_loqc",
+    "scale_tag": "loqc_sum1_3m_2p",
+    "expected": 1.0000000001137417,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_015.py"
+  },
+  {
+    "id": "S2_SVA_016",
+    "pillar": "invariants",
+    "domain": "dv_loqc",
+    "scale_tag": "loqc_sum1_4m_2p",
+    "expected": 1.0000000002116904,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_016.py"
+  },
+  {
+    "id": "S2_SVA_017",
+    "pillar": "invariants",
+    "domain": "dv_loqc",
+    "scale_tag": "loqc_tichy_suppression_3m",
+    "expected": 5.209640499567472e-32,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_017.py"
+  },
+  {
+    "id": "S2_SVA_018",
+    "pillar": "invariants",
+    "domain": "dv_loqc",
+    "scale_tag": "loqc_tichy_suppression_4m",
+    "expected": 0.0,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_018.py"
+  },
+  {
+    "id": "S2_SVA_019",
+    "pillar": "invariants",
+    "domain": "dv_loqc",
+    "scale_tag": "loqc_sylvester_suppression_4m",
+    "expected": 0.0,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_019.py"
+  },
+  {
+    "id": "S2_SVA_020",
+    "pillar": "invariants",
+    "domain": "qubit",
+    "scale_tag": "qubit_chsh_tsirelson_bound",
+    "expected": 2.8284271247461894,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_020.py"
+  },
+  {
+    "id": "S2_SVA_021",
+    "pillar": "invariants",
+    "domain": "qubit",
+    "scale_tag": "qubit_prob_sum1_3q",
+    "expected": 1.0,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_021.py"
+  },
+  {
+    "id": "S2_SVA_022",
+    "pillar": "invariants",
+    "domain": "qubit",
+    "scale_tag": "qubit_prob_sum1_4q",
+    "expected": 1.0,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_022.py"
+  },
+  {
+    "id": "S2_SVA_023",
+    "pillar": "invariants",
+    "domain": "qubit",
+    "scale_tag": "qubit_prob_sum1_5q",
+    "expected": 1.0,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_023.py"
+  },
+  {
+    "id": "S2_SVA_024",
+    "pillar": "invariants",
+    "domain": "qubit",
+    "scale_tag": "qubit_involution_1",
+    "expected": 1.0,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_024.py"
+  },
+  {
+    "id": "S2_SVA_025",
+    "pillar": "invariants",
+    "domain": "qubit",
+    "scale_tag": "qubit_involution_2",
+    "expected": 1.0,
+    "file": "stage2_tests/01_physics_invariants_sva/test_s2_sva_025.py"
+  },
+  {
+    "id": "S2_GRAD_001",
+    "pillar": "gradients",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_grad_disp_r",
+    "expected": 1.4168317476023928,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_001.py"
+  },
+  {
+    "id": "S2_GRAD_002",
+    "pillar": "gradients",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_grad_disp_phi",
+    "expected": 0.33473371292542986,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_002.py"
+  },
+  {
+    "id": "S2_GRAD_003",
+    "pillar": "gradients",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_grad_sq_r",
+    "expected": 4.220801396881413,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_003.py"
+  },
+  {
+    "id": "S2_GRAD_004",
+    "pillar": "gradients",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_grad_sq_phi",
+    "expected": 0.8148128111340468,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_004.py"
+  },
+  {
+    "id": "S2_GRAD_005",
+    "pillar": "gradients",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_grad_rot_phi",
+    "expected": -1.0360252601364728,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_005.py"
+  },
+  {
+    "id": "S2_GRAD_006",
+    "pillar": "gradients",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_grad_bs_theta",
+    "expected": 0.2671711168522606,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_006.py"
+  },
+  {
+    "id": "S2_GRAD_007",
+    "pillar": "gradients",
+    "domain": "cv_gaussian",
+    "scale_tag": "cvg_grad_tms_r",
+    "expected": 2.5636373674808866,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_007.py"
+  },
+  {
+    "id": "S2_GRAD_008",
+    "pillar": "gradients",
+    "domain": "cv_fock",
+    "scale_tag": "fock_grad_kerr_kappa",
+    "expected": -0.604376464230505,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_008.py"
+  },
+  {
+    "id": "S2_GRAD_009",
+    "pillar": "gradients",
+    "domain": "cv_fock",
+    "scale_tag": "fock_grad_cubic_gamma",
+    "expected": -0.47722423316756685,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_009.py"
+  },
+  {
+    "id": "S2_GRAD_010",
+    "pillar": "gradients",
+    "domain": "cv_fock",
+    "scale_tag": "fock_grad_fock_disp_r",
+    "expected": 0.8129703232953588,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_010.py"
+  },
+  {
+    "id": "S2_GRAD_011",
+    "pillar": "gradients",
+    "domain": "cv_fock",
+    "scale_tag": "fock_grad_fock_sq_r",
+    "expected": 0.8549004638244705,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_011.py"
+  },
+  {
+    "id": "S2_GRAD_012",
+    "pillar": "gradients",
+    "domain": "cv_fock",
+    "scale_tag": "fock_grad_crosskerr_kappa",
+    "expected": -0.027545284159158353,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_012.py"
+  },
+  {
+    "id": "S2_GRAD_013",
+    "pillar": "gradients",
+    "domain": "cv_fock",
+    "scale_tag": "fock_grad_fock_bs_theta",
+    "expected": 0.9981258864866226,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_013.py"
+  },
+  {
+    "id": "S2_GRAD_014",
+    "pillar": "gradients",
+    "domain": "dv_loqc",
+    "scale_tag": "loqc_grad_mzi_1p_1",
+    "expected": 0.1672379411676861,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_014.py"
+  },
+  {
+    "id": "S2_GRAD_015",
+    "pillar": "gradients",
+    "domain": "dv_loqc",
+    "scale_tag": "loqc_grad_mzi_1p_2",
+    "expected": 0.07808729335367914,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_015.py"
+  },
+  {
+    "id": "S2_GRAD_016",
+    "pillar": "gradients",
+    "domain": "dv_loqc",
+    "scale_tag": "loqc_grad_hom_2p_1",
+    "expected": -0.3593783908434344,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_016.py"
+  },
+  {
+    "id": "S2_GRAD_017",
+    "pillar": "gradients",
+    "domain": "dv_loqc",
+    "scale_tag": "loqc_grad_hom_2p_2",
+    "expected": -0.18607600315301284,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_017.py"
+  },
+  {
+    "id": "S2_GRAD_018",
+    "pillar": "gradients",
+    "domain": "dv_loqc",
+    "scale_tag": "loqc_grad_clements4m_1",
+    "expected": 0.07897211861535025,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_018.py"
+  },
+  {
+    "id": "S2_GRAD_019",
+    "pillar": "gradients",
+    "domain": "dv_loqc",
+    "scale_tag": "loqc_grad_clements4m_2",
+    "expected": 0.06233037765038945,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_019.py"
+  },
+  {
+    "id": "S2_GRAD_020",
+    "pillar": "gradients",
+    "domain": "qubit",
+    "scale_tag": "qubit_ps_grad_4q_1",
+    "expected": -0.051897949209461294,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_020.py"
+  },
+  {
+    "id": "S2_GRAD_021",
+    "pillar": "gradients",
+    "domain": "qubit",
+    "scale_tag": "qubit_ps_grad_6q_2",
+    "expected": 0.4829839471078914,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_021.py"
+  },
+  {
+    "id": "S2_GRAD_022",
+    "pillar": "gradients",
+    "domain": "qubit",
+    "scale_tag": "qubit_ps_grad_4q_3",
+    "expected": -0.44761617543226984,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_022.py"
+  },
+  {
+    "id": "S2_GRAD_023",
+    "pillar": "gradients",
+    "domain": "qubit",
+    "scale_tag": "qubit_hessian_6q_1",
+    "expected": -0.28803659288522787,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_023.py"
+  },
+  {
+    "id": "S2_GRAD_024",
+    "pillar": "gradients",
+    "domain": "qubit",
+    "scale_tag": "qubit_hessian_4q_2",
+    "expected": 0.0013668096423455648,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_024.py"
+  },
+  {
+    "id": "S2_GRAD_025",
+    "pillar": "gradients",
+    "domain": "qubit",
+    "scale_tag": "qubit_hessian_6q_3",
+    "expected": -0.22438170534494983,
+    "file": "stage2_tests/02_differentiability_and_gradients/test_s2_grad_025.py"
+  },
+  {
+    "id": "S2_SCALE_001",
+    "pillar": "scaling",
+    "domain": "qubit",
+    "scale_tag": "scale_qubit_6q",
+    "expected": 0.060406165612143715,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_001.py"
+  },
+  {
+    "id": "S2_SCALE_002",
+    "pillar": "scaling",
+    "domain": "qubit",
+    "scale_tag": "scale_qubit_8q",
+    "expected": 0.06693511354562912,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_002.py"
+  },
+  {
+    "id": "S2_SCALE_003",
+    "pillar": "scaling",
+    "domain": "qubit",
+    "scale_tag": "scale_qubit_10q",
+    "expected": 0.07085122108476727,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_003.py"
+  },
+  {
+    "id": "S2_SCALE_004",
+    "pillar": "scaling",
+    "domain": "qubit",
+    "scale_tag": "scale_qubit_12q",
+    "expected": 0.07346039821172996,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_004.py"
+  },
+  {
+    "id": "S2_SCALE_005",
+    "pillar": "scaling",
+    "domain": "qubit",
+    "scale_tag": "scale_qubit_14q",
+    "expected": 0.07532300603688694,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_005.py"
+  },
+  {
+    "id": "S2_SCALE_006",
+    "pillar": "scaling",
+    "domain": "qubit",
+    "scale_tag": "scale_qubit_16q",
+    "expected": 0.547853364187385,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_006.py"
+  },
+  {
+    "id": "S2_SCALE_007",
+    "pillar": "scaling",
+    "domain": "qubit",
+    "scale_tag": "scale_qubit_17q",
+    "expected": 0.547853364187385,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_007.py"
+  },
+  {
+    "id": "S2_SCALE_008",
+    "pillar": "scaling",
+    "domain": "qubit",
+    "scale_tag": "scale_qubit_18q",
+    "expected": 0.478272235078077,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_008.py"
+  },
+  {
+    "id": "S2_SCALE_009",
+    "pillar": "scaling",
+    "domain": "cv_gaussian",
+    "scale_tag": "scale_cvg_8m",
+    "expected": 0.194637001727183,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_009.py"
+  },
+  {
+    "id": "S2_SCALE_010",
+    "pillar": "scaling",
+    "domain": "cv_gaussian",
+    "scale_tag": "scale_cvg_12m",
+    "expected": 0.16101594776179196,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_010.py"
+  },
+  {
+    "id": "S2_SCALE_011",
+    "pillar": "scaling",
+    "domain": "cv_gaussian",
+    "scale_tag": "scale_cvg_16m",
+    "expected": 1.0000000000000004,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_011.py"
+  },
+  {
+    "id": "S2_SCALE_012",
+    "pillar": "scaling",
+    "domain": "cv_gaussian",
+    "scale_tag": "scale_cvg_24m",
+    "expected": 0.14018479515115678,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_012.py"
+  },
+  {
+    "id": "S2_SCALE_013",
+    "pillar": "scaling",
+    "domain": "cv_gaussian",
+    "scale_tag": "scale_cvg_32m",
+    "expected": 1.0000000000000024,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_013.py"
+  },
+  {
+    "id": "S2_SCALE_014",
+    "pillar": "scaling",
+    "domain": "cv_gaussian",
+    "scale_tag": "scale_cvg_48m",
+    "expected": 0.9999999999999989,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_014.py"
+  },
+  {
+    "id": "S2_SCALE_015",
+    "pillar": "scaling",
+    "domain": "cv_gaussian",
+    "scale_tag": "scale_cvg_56m",
+    "expected": 0.23887565908384212,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_015.py"
+  },
+  {
+    "id": "S2_SCALE_016",
+    "pillar": "scaling",
+    "domain": "cv_gaussian",
+    "scale_tag": "scale_cvg_64m",
+    "expected": 1.000000000000003,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_016.py"
+  },
+  {
+    "id": "S2_SCALE_017",
+    "pillar": "scaling",
+    "domain": "dv_loqc",
+    "scale_tag": "scale_loqc_6m_4p",
+    "expected": 0.00023144256702820057,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_017.py"
+  },
+  {
+    "id": "S2_SCALE_018",
+    "pillar": "scaling",
+    "domain": "dv_loqc",
+    "scale_tag": "scale_loqc_7m_5p",
+    "expected": 0.000705196761065669,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_018.py"
+  },
+  {
+    "id": "S2_SCALE_019",
+    "pillar": "scaling",
+    "domain": "dv_loqc",
+    "scale_tag": "scale_loqc_8m_5p",
+    "expected": 0.000678986110983353,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_019.py"
+  },
+  {
+    "id": "S2_SCALE_020",
+    "pillar": "scaling",
+    "domain": "dv_loqc",
+    "scale_tag": "scale_loqc_8m_6p",
+    "expected": 3.525732680535803e-05,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_020.py"
+  },
+  {
+    "id": "S2_SCALE_021",
+    "pillar": "scaling",
+    "domain": "dv_loqc",
+    "scale_tag": "scale_loqc_9m_6p",
+    "expected": 5.1173622832879895e-05,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_021.py"
+  },
+  {
+    "id": "S2_SCALE_022",
+    "pillar": "scaling",
+    "domain": "dv_loqc",
+    "scale_tag": "scale_loqc_10m_7p",
+    "expected": 0.00017752196121078478,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_022.py"
+  },
+  {
+    "id": "S2_SCALE_023",
+    "pillar": "scaling",
+    "domain": "dv_loqc",
+    "scale_tag": "scale_loqc_10m_8p",
+    "expected": 3.5304989069100634e-05,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_023.py"
+  },
+  {
+    "id": "S2_SCALE_024",
+    "pillar": "scaling",
+    "domain": "dv_loqc",
+    "scale_tag": "scale_loqc_12m_9p",
+    "expected": 5.661660762690133e-06,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_024.py"
+  },
+  {
+    "id": "S2_SCALE_025",
+    "pillar": "scaling",
+    "domain": "cv_fock",
+    "scale_tag": "scale_fock_1m_c16",
+    "expected": 1.3960948639777313,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_025.py"
+  },
+  {
+    "id": "S2_SCALE_026",
+    "pillar": "scaling",
+    "domain": "cv_fock",
+    "scale_tag": "scale_fock_1m_c24",
+    "expected": 0.4327477353771478,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_026.py"
+  },
+  {
+    "id": "S2_SCALE_027",
+    "pillar": "scaling",
+    "domain": "cv_fock",
+    "scale_tag": "scale_fock_1m_c32",
+    "expected": 0.03463657896036378,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_027.py"
+  },
+  {
+    "id": "S2_SCALE_028",
+    "pillar": "scaling",
+    "domain": "cv_fock",
+    "scale_tag": "scale_fock_1m_c48",
+    "expected": 1.0852086001472614,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_028.py"
+  },
+  {
+    "id": "S2_SCALE_029",
+    "pillar": "scaling",
+    "domain": "cv_fock",
+    "scale_tag": "scale_fock_2m_c8",
+    "expected": 0.39554672767652893,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_029.py"
+  },
+  {
+    "id": "S2_SCALE_030",
+    "pillar": "scaling",
+    "domain": "cv_fock",
+    "scale_tag": "scale_fock_2m_c10",
+    "expected": 1.59252863752393,
+    "file": "stage2_tests/03_scaling_and_performance/test_s2_scale_030.py"
+  },
+  {
+    "id": "S2_HW_001",
+    "pillar": "hardware",
+    "domain": "cv_gaussian",
+    "scale_tag": "hw_loss_cvg_0.5dB",
+    "expected": 0.22936676228825004,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_001.py"
+  },
+  {
+    "id": "S2_HW_002",
+    "pillar": "hardware",
+    "domain": "cv_gaussian",
+    "scale_tag": "hw_loss_cvg_1.5dB",
+    "expected": 0.38786425636694516,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_002.py"
+  },
+  {
+    "id": "S2_HW_003",
+    "pillar": "hardware",
+    "domain": "cv_gaussian",
+    "scale_tag": "hw_loss_cvg_3.0dB",
+    "expected": 0.5666410837536083,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_003.py"
+  },
+  {
+    "id": "S2_HW_004",
+    "pillar": "hardware",
+    "domain": "cv_fock",
+    "scale_tag": "hw_loss_fock_2p_6.0dB",
+    "expected": 0.06309573379529033,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_004.py"
+  },
+  {
+    "id": "S2_HW_005",
+    "pillar": "hardware",
+    "domain": "cv_fock",
+    "scale_tag": "hw_loss_fock_3p_10.0dB",
+    "expected": 0.0010000000431686004,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_005.py"
+  },
+  {
+    "id": "S2_HW_006",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_mzi_dc_err_0pct",
+    "expected": 3.749399456654644e-33,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_006.py"
+  },
+  {
+    "id": "S2_HW_007",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_mzi_dc_err_1pct",
+    "expected": 3.747899696927206e-33,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_007.py"
+  },
+  {
+    "id": "S2_HW_008",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_mzi_dc_err_3pct",
+    "expected": 3.7359016164729676e-33,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_008.py"
+  },
+  {
+    "id": "S2_HW_009",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_mzi_dc_err_5pct",
+    "expected": 3.711905460563366e-33,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_009.py"
+  },
+  {
+    "id": "S2_HW_010",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_mzi_dc_err_8pct",
+    "expected": 3.6534148302644155e-33,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_010.py"
+  },
+  {
+    "id": "S2_HW_011",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_thermal_xtalk_0.01rad",
+    "expected": 0.04765094829293085,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_011.py"
+  },
+  {
+    "id": "S2_HW_012",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_thermal_xtalk_0.03rad",
+    "expected": 0.04874746064560617,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_012.py"
+  },
+  {
+    "id": "S2_HW_013",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_thermal_xtalk_0.08rad",
+    "expected": 0.05114041670458214,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_013.py"
+  },
+  {
+    "id": "S2_HW_014",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_thermal_xtalk_0.15rad",
+    "expected": 0.05356828674042387,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_014.py"
+  },
+  {
+    "id": "S2_HW_015",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_thermal_xtalk_0.25rad",
+    "expected": 0.05497356844963915,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_015.py"
+  },
+  {
+    "id": "S2_HW_016",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_hom_imbalance_4pct",
+    "expected": 0.006400000505804735,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_016.py"
+  },
+  {
+    "id": "S2_HW_017",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_hom_imbalance_10pct",
+    "expected": 0.04000000094639378,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_017.py"
+  },
+  {
+    "id": "S2_HW_018",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_ralph_cnot_phase_err_0.05",
+    "expected": 0.1110416817320627,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_018.py"
+  },
+  {
+    "id": "S2_HW_019",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_ralph_cnot_phase_err_0.15",
+    "expected": 0.11048728272346142,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_019.py"
+  },
+  {
+    "id": "S2_HW_020",
+    "pillar": "hardware",
+    "domain": "dv_loqc",
+    "scale_tag": "hw_ralph_cnot_phase_err_0.35",
+    "expected": 0.10774292913144885,
+    "file": "stage2_tests/04_photonic_hardware_and_noise/test_s2_hw_020.py"
+  },
+  {
+    "id": "S2_EDGE_001",
+    "pillar": "corners",
+    "domain": "cv_gaussian",
+    "scale_tag": "edge_extreme_sq_r=2.0",
+    "expected": 0.9999999999992918,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_001.py"
+  },
+  {
+    "id": "S2_EDGE_002",
+    "pillar": "corners",
+    "domain": "cv_gaussian",
+    "scale_tag": "edge_extreme_sq_r=2.5",
+    "expected": 3.0238034298690764e-12,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_002.py"
+  },
+  {
+    "id": "S2_EDGE_003",
+    "pillar": "corners",
+    "domain": "cv_gaussian",
+    "scale_tag": "edge_extreme_sq_r=3.0",
+    "expected": 1.0000000000480058,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_003.py"
+  },
+  {
+    "id": "S2_EDGE_004",
+    "pillar": "corners",
+    "domain": "cv_gaussian",
+    "scale_tag": "edge_extreme_sq_r=3.5",
+    "expected": -1.691938256165315e-10,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_004.py"
+  },
+  {
+    "id": "S2_EDGE_005",
+    "pillar": "corners",
+    "domain": "cv_gaussian",
+    "scale_tag": "edge_extreme_sq_r=4.0",
+    "expected": 1.000000236407003,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_005.py"
+  },
+  {
+    "id": "S2_EDGE_006",
+    "pillar": "corners",
+    "domain": "qubit",
+    "scale_tag": "edge_deep100_qubit_1",
+    "expected": 1.0,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_006.py"
+  },
+  {
+    "id": "S2_EDGE_007",
+    "pillar": "corners",
+    "domain": "qubit",
+    "scale_tag": "edge_deep100_qubit_2",
+    "expected": 1.0000000000000004,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_007.py"
+  },
+  {
+    "id": "S2_EDGE_008",
+    "pillar": "corners",
+    "domain": "cv_gaussian",
+    "scale_tag": "edge_deep120_cvg_1",
+    "expected": 1.0000000000000002,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_008.py"
+  },
+  {
+    "id": "S2_EDGE_009",
+    "pillar": "corners",
+    "domain": "cv_gaussian",
+    "scale_tag": "edge_deep120_cvg_2",
+    "expected": -2.220446049250313e-16,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_009.py"
+  },
+  {
+    "id": "S2_EDGE_010",
+    "pillar": "corners",
+    "domain": "dv_loqc",
+    "scale_tag": "edge_deep80_loqc",
+    "expected": 0.9999999999999991,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_010.py"
+  },
+  {
+    "id": "S2_EDGE_011",
+    "pillar": "corners",
+    "domain": "qubit",
+    "scale_tag": "edge_tiny_angle_1e-7",
+    "expected": 0.9999999999999951,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_011.py"
+  },
+  {
+    "id": "S2_EDGE_012",
+    "pillar": "corners",
+    "domain": "qubit",
+    "scale_tag": "edge_phase_wrap_10000pi",
+    "expected": 0.6801683236667349,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_012.py"
+  },
+  {
+    "id": "S2_EDGE_013",
+    "pillar": "corners",
+    "domain": "cv_gaussian",
+    "scale_tag": "edge_cvg_phase_wrap_2000pi",
+    "expected": 1.1219713480057554,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_013.py"
+  },
+  {
+    "id": "S2_EDGE_014",
+    "pillar": "corners",
+    "domain": "dv_loqc",
+    "scale_tag": "edge_loqc_phase_wrap_5000pi",
+    "expected": 0.39712527931346364,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_014.py"
+  },
+  {
+    "id": "S2_EDGE_015",
+    "pillar": "corners",
+    "domain": "cv_fock",
+    "scale_tag": "edge_fock_tiny_disp_1e-6",
+    "expected": 0.9999999999989999,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_015.py"
+  },
+  {
+    "id": "S2_EDGE_016",
+    "pillar": "corners",
+    "domain": "dv_loqc",
+    "scale_tag": "edge_bunching_4p",
+    "expected": 0.3750000000000002,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_016.py"
+  },
+  {
+    "id": "S2_EDGE_017",
+    "pillar": "corners",
+    "domain": "dv_loqc",
+    "scale_tag": "edge_bunching_5p",
+    "expected": 0.31249999899840497,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_017.py"
+  },
+  {
+    "id": "S2_EDGE_018",
+    "pillar": "corners",
+    "domain": "dv_loqc",
+    "scale_tag": "edge_bunching_6p",
+    "expected": 0.3125000000000013,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_018.py"
+  },
+  {
+    "id": "S2_EDGE_019",
+    "pillar": "corners",
+    "domain": "cv_fock",
+    "scale_tag": "edge_cross_engine_cvg_fock_1m",
+    "expected": 0.0,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_019.py"
+  },
+  {
+    "id": "S2_EDGE_020",
+    "pillar": "corners",
+    "domain": "cv_fock",
+    "scale_tag": "edge_cross_engine_cvg_fock_2m",
+    "expected": 0.0,
+    "file": "stage2_tests/05_numerical_corners_and_stress/test_s2_edge_020.py"
+  }
+]

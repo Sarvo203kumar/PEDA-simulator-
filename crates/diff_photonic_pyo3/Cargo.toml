@@ -1,0 +1,31 @@
+[package]
+name = "diff_photonic_pyo3"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "High-Performance Zero-Copy C-ABI / Python Extension for Differentiable Photonic EDA & Quantum QPU Simulation"
+
+[lib]
+name = "diff_photonic_native"
+crate-type = ["cdylib", "rlib"]
+path = "src/lib.rs"
+
+[dependencies]
+diff_photonic_core = { workspace = true }
+diff_photonic_circuit = { workspace = true }
+diff_photonic_models = { workspace = true }
+diff_photonic_solvers = { workspace = true }
+diff_photonic_quantum = { workspace = true }
+diff_photonic_pdk = { workspace = true }
+sim_core = { workspace = true }
+frontend = { workspace = true }
+scheduler = { workspace = true }
+photon_eda_project = { workspace = true }
+electro_photonic_bridge = { workspace = true }
+ultra_sim = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

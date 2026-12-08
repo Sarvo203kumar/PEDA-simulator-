@@ -1,0 +1,142 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/sim_core",
+    "crates/scheduler",
+    "crates/sva",
+    "crates/uvm",
+    "crates/ffi",
+    "crates/eda_solver",
+    "crates/frontend",
+    "crates/coverage",
+    "crates/sim_cli",
+    "crates/sim_gui",
+    "crates/layout_sim",
+    "crates/photonic_qpu",
+    "crates/diff_photonic_core",
+    "crates/diff_photonic_circuit",
+    "crates/diff_photonic_models",
+    "crates/diff_photonic_solvers",
+    "crates/diff_photonic_layout",
+    "crates/diff_photonic_quantum",
+    "crates/diff_photonic_electro_opt",
+    "crates/diff_photonic_service",
+    "crates/diff_photonic_gui",
+    "crates/diff_photonic_pdk",
+    "crates/diff_photonic_pyo3",
+    "crates/pennylane_rust",
+    "crates/photonic_neuromorphic",
+    "crates/diff_photonic_qec",
+    "crates/diff_photonic_cpo",
+    "crates/photon_eda_project",
+    "crates/electro_photonic_bridge",
+    "crates/unified_shell",
+    "crates/ultra_sim",
+    "crates/photon_eda_3d",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["EDA Systems Engineering Team <eda-team@example.com>"]
+license = "Apache-2.0"
+
+[workspace.dependencies]
+# Intra-workspace crate dependencies
+sim_core = { path = "crates/sim_core" }
+scheduler = { path = "crates/scheduler" }
+sva = { path = "crates/sva" }
+uvm = { path = "crates/uvm" }
+ffi = { path = "crates/ffi" }
+eda_solver = { path = "crates/eda_solver" }
+frontend = { path = "crates/frontend" }
+coverage = { path = "crates/coverage" }
+layout_sim = { path = "crates/layout_sim" }
+photonic_qpu = { path = "crates/photonic_qpu" }
+photonic_neuromorphic = { path = "crates/photonic_neuromorphic" }
+diff_photonic_core = { path = "crates/diff_photonic_core" }
+diff_photonic_circuit = { path = "crates/diff_photonic_circuit" }
+diff_photonic_models = { path = "crates/diff_photonic_models" }
+diff_photonic_solvers = { path = "crates/diff_photonic_solvers" }
+diff_photonic_layout = { path = "crates/diff_photonic_layout" }
+diff_photonic_quantum = { path = "crates/diff_photonic_quantum" }
+diff_photonic_electro_opt = { path = "crates/diff_photonic_electro_opt" }
+diff_photonic_service = { path = "crates/diff_photonic_service" }
+diff_photonic_pdk = { path = "crates/diff_photonic_pdk" }
+diff_photonic_qec = { path = "crates/diff_photonic_qec" }
+diff_photonic_cpo = { path = "crates/diff_photonic_cpo" }
+photon_eda_project = { path = "crates/photon_eda_project" }
+electro_photonic_bridge = { path = "crates/electro_photonic_bridge" }
+ultra_sim = { path = "crates/ultra_sim" }
+unified_shell = { path = "crates/unified_shell", default-features = false }
+diff_photonic_gui = { path = "crates/diff_photonic_gui" }
+
+# Serialization & Schemas
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# High-Performance Arenas & Concurrency
+slotmap = "1.0"
+rayon = "1.10"
+
+# CLI & Diagnostics
+clap = { version = "4.5", features = ["derive", "env"] }
+
+# Benchmarking
+criterion = "0.5"
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "warn"
+
+[workspace.lints.clippy]
+undocumented_unsafe_blocks = "warn"
+
+[profile.dev]
+opt-level = 0
+debug = true
+overflow-checks = true
+
+[profile.dev.package.sim_core]
+opt-level = 3
+overflow-checks = false
+
+[profile.dev.package.scheduler]
+opt-level = 3
+overflow-checks = false
+
+[profile.dev.package.sva]
+opt-level = 3
+overflow-checks = false
+
+[profile.dev.package.coverage]
+opt-level = 3
+overflow-checks = false
+
+[profile.dev.package.frontend]
+opt-level = 3
+overflow-checks = false
+
+[profile.dev.package.ultra_sim]
+opt-level = 3
+overflow-checks = false
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "unwind"
+debug = false
+strip = "symbols"
+
+[profile.regression]
+inherits = "release"
+opt-level = 3
+lto = "fat"
+panic = "unwind"
+overflow-checks = false
+
+[profile.bench]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+debug = false

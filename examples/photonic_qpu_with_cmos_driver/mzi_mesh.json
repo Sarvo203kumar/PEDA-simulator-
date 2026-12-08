@@ -1,0 +1,11 @@
+{
+  "name": "mzi_2mode_bridge",
+  "num_modes": 2,
+  "wavelength_nm": 1550.0,
+  "components": [
+    { "id": "dc1", "type": "DirectionalCoupler", "split_ratio": 0.5 },
+    { "id": "ps0", "type": "ThermoOpticPhaseShifter", "heater_index": 0 },
+    { "id": "ps1", "type": "ThermoOpticPhaseShifter", "heater_index": 1 },
+    { "id": "dc2", "type": "DirectionalCoupler", "split_ratio": 0.5 }
+  ]
+}

@@ -1,0 +1,17 @@
+[package]
+name = "sim_core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[features]
+default = []
+portable_simd = []
+
+[dependencies]
+serde = { workspace = true }
+rayon = { workspace = true }
+
+[lints]
+workspace = true

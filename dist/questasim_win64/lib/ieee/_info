@@ -1,0 +1,8 @@
+; QuestaSim Pure Rust Library Manifest
+Library = ieee
+Version = 10.4e-rust
+Created = 2026-11-20 12:00:00 UTC
+[DesignUnits]
+std_logic_1164|package|lib/src/ieee/std_logic_1164.vhd|2026-11-20 12:00:00 UTC|0|0|0
+numeric_std|package|lib/src/ieee/numeric_std.vhd|2026-11-20 12:00:00 UTC|0|0|0
+math_real|package|lib/src/ieee/math_real.vhd|2026-11-20 12:00:00 UTC|0|0|0

@@ -1,0 +1,89 @@
+// SPDX-FileCopyrightText: 2001-2020 Daniel Kroening, Edmund Clarke
+// SPDX-License-Identifier: BSD-3-Clause
+//
+// (C) 2001-2020, Daniel Kroening, Edmund Clarke,
+// Computer Science Department, University of Oxford
+// Computer Science Department, Carnegie Mellon University
+//
+// All rights reserved. Redistribution and use in source and binary forms, with
+// or without modification, are permitted provided that the following
+// conditions are met:
+//
+//   1. Redistributions of source code must retain the above copyright
+//      notice, this list of conditions and the following disclaimer.
+//
+//   2. Redistributions in binary form must reproduce the above copyright
+//      notice, this list of conditions and the following disclaimer in the
+//      documentation and/or other materials provided with the distribution.
+//
+//   3. Neither the name of the University nor the names of its contributors
+//      may be used to endorse or promote products derived from this software
+//      without specific prior written permission.
+//
+// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+// AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+// IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+// ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+// LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+// CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+// SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+// INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+// CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+// ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+// POSSIBILITY OF SUCH DAMAGE.
+//
+// You can contact the author at:
+//   - homepage : https://www.cprover.org/ebmc/
+//   - source repository : https://github.com/diffblue/hw-cbmc
+
+module t (
+    input clk,
+    input reset
+);
+  eventually1 eventually1 (.*);
+  sva_implies2 sva_implies2 (
+      .a(clk),
+      .b(reset)
+  );
+  sva_iff2 sva_iff2 (
+      .a(clk),
+      .b(reset)
+  );
+endmodule
+
+module eventually1 (
+    input clk,
+    input reset
+);
+
+  // count up from 0 to 10
+  reg [7:0] counter;
+  initial counter = 0;
+
+  always @(posedge clk) if (counter != 10) counter = counter + 1;
+
+  // expected to pass
+  p0 :
+  assert property (@(posedge clk) counter == 1 implies eventually[1: 2] counter == 3);
+
+endmodule
+
+module sva_implies2 (
+    input a,
+    b
+);
+
+  p2 :
+  assert property (@(posedge a) (eventually[0: 1] a) implies (eventually[0: 1] a));
+
+endmodule
+
+module sva_iff2 (
+    input a,
+    b
+);
+
+  p1 :
+  assert property (@(posedge a) (eventually[0: 1] a) iff (eventually[0: 1] a));
+
+endmodule

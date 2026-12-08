@@ -1,0 +1,31 @@
+[package]
+name = "diff_photonic_service"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Simulation Service Daemon (REST API, Netlist Compiler, Wavelength Sweep, Monte Carlo Yield, WebSocket Streamer)"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "diff_photonic_service"
+path = "src/main.rs"
+
+[dependencies]
+diff_photonic_core = { workspace = true }
+diff_photonic_circuit = { workspace = true }
+diff_photonic_models = { workspace = true }
+diff_photonic_solvers = { workspace = true }
+diff_photonic_quantum = { workspace = true }
+diff_photonic_electro_opt = { workspace = true }
+diff_photonic_pdk = { workspace = true }
+electro_photonic_bridge = { workspace = true }
+ultra_sim = { workspace = true }
+sim_core = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,23 @@
+[package]
+name = "ultra_sim"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "High-Efficiency Compiled Procedural IEEE 1800 Software Simulator, Rayon PDES Kernel, and Cryptographic EDA Evidence Engine"
+
+[dependencies]
+sim_core = { workspace = true }
+scheduler = { workspace = true }
+frontend = { workspace = true }
+sva = { workspace = true }
+coverage = { workspace = true }
+ffi = { workspace = true }
+uvm = { workspace = true }
+eda_solver = { workspace = true }
+rayon = { version = "1.10" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

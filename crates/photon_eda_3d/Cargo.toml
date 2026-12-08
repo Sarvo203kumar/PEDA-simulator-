@@ -1,0 +1,62 @@
+[package]
+name = "photon_eda_3d"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "3D Interactive Workbench for Photonic Quantum EDA & HDL Simulation"
+
+[[bin]]
+name = "photon_eda_3d"
+path = "src/main.rs"
+
+[dependencies]
+# Workspace crates
+layout_sim = { workspace = true }
+sim_core = { workspace = true }
+ultra_sim = { workspace = true }
+sva = { workspace = true }
+coverage = { workspace = true }
+uvm = { workspace = true }
+eda_solver = { workspace = true }
+frontend = { workspace = true }
+photonic_qpu = { workspace = true }
+photon_eda_project = { workspace = true }
+electro_photonic_bridge = { workspace = true }
+diff_photonic_core = { workspace = true }
+diff_photonic_solvers = { workspace = true }
+diff_photonic_quantum = { workspace = true }
+diff_photonic_pdk = { workspace = true }
+unified_shell = { workspace = true, default-features = false }
+clap = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+# Bevy Engine (3D rendering, ECS, PBR pipeline — pruned unused audio/gltf/gamepad features)
+bevy = { version = "0.15", default-features = false, features = [
+    "bevy_asset",
+    "bevy_color",
+    "bevy_core_pipeline",
+    "bevy_gizmos",
+    "bevy_mesh_picking_backend",
+    "bevy_pbr",
+    "bevy_picking",
+    "bevy_render",
+    "bevy_state",
+    "bevy_window",
+    "bevy_winit",
+    "custom_cursor",
+    "hdr",
+    "multi_threaded",
+    "png",
+    "tonemapping_luts",
+] }
+
+# egui integration inside Bevy for 2D panels/docking (0.32 targets Bevy 0.15 + egui 0.30)
+bevy_egui = "0.32"
+
+# Orbit camera for 3D viewport navigation with egui pointer capture integration
+bevy_panorbit_camera = { version = "0.22", features = ["bevy_egui"] }
+
+[lints]
+workspace = true

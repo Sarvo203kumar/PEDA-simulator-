@@ -1,0 +1,26 @@
+{
+  "DESIGN_NAME": "chip_top",
+  "VERILOG_FILES": [
+    "dir::src/chip_top.v"
+  ],
+  "PDK": "sky130A",
+  "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 10.0,
+  "DESIGN_IS_CORE": 1,
+  "FP_SIZING": "absolute",
+  "DIE_AREA": [0, 0, 900, 900],
+  "CORE_AREA": [30, 30, 870, 870],
+  "PL_TARGET_DENSITY": 0.55,
+  "SYNTH_STRATEGY": "AREA 0",
+  "RUN_CTS": 1,
+  "RUN_KLAYOUT": 1,
+  "RUN_KLAYOUT_DRC": 1,
+  "MAGIC_GENERATE_GDS": 1,
+  "MAGIC_DRC_USE_GDS": 1,
+  "KLAYOUT_GENERATE_OASIS": 1,
+  "KLAYOUT_WRITE_OASIS": 1,
+  "RUN_LVS": 1,
+  "TAKE_LAYOUT_SCREENSHOT": 1
+}
+

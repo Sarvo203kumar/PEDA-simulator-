@@ -1,0 +1,4162 @@
+[
+  {
+    "id": "CVG_001",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 1.0924496696960107,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_001.py"
+  },
+  {
+    "id": "CVG_002",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 1.7875789575043466,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_002.py"
+  },
+  {
+    "id": "CVG_003",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 2.013752707470431,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_003.py"
+  },
+  {
+    "id": "CVG_004",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 1.2551692535322254,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_004.py"
+  },
+  {
+    "id": "CVG_005",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.5048319047008669,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_005.py"
+  },
+  {
+    "id": "CVG_006",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 1.1364135540386415,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_006.py"
+  },
+  {
+    "id": "CVG_007",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.13680195086165392,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_007.py"
+  },
+  {
+    "id": "CVG_008",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 1.7790745938119639,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_008.py"
+  },
+  {
+    "id": "CVG_009",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 1.0,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_009.py"
+  },
+  {
+    "id": "CVG_010",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.906743707746011,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_010.py"
+  },
+  {
+    "id": "CVG_011",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.5677307238272871,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_011.py"
+  },
+  {
+    "id": "CVG_012",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.4869767648862127,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_012.py"
+  },
+  {
+    "id": "CVG_013",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 1.0,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_013.py"
+  },
+  {
+    "id": "CVG_014",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 2.387872915105463,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_014.py"
+  },
+  {
+    "id": "CVG_015",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.8082943305679253,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_015.py"
+  },
+  {
+    "id": "CVG_016",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 2.71595277563461,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_016.py"
+  },
+  {
+    "id": "CVG_017",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.0,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_017.py"
+  },
+  {
+    "id": "CVG_018",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.5106247935461313,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_018.py"
+  },
+  {
+    "id": "CVG_019",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.8277874892007199,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_019.py"
+  },
+  {
+    "id": "CVG_020",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 5.832075670526663,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_020.py"
+  },
+  {
+    "id": "CVG_021",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": -0.39606208461772757,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_021.py"
+  },
+  {
+    "id": "CVG_022",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": -2.141090922816615,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_022.py"
+  },
+  {
+    "id": "CVG_023",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.8681771206171255,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_023.py"
+  },
+  {
+    "id": "CVG_024",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 1.0,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_024.py"
+  },
+  {
+    "id": "CVG_025",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.5983718670250002,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_025.py"
+  },
+  {
+    "id": "CVG_026",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": -0.18508897918937967,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_026.py"
+  },
+  {
+    "id": "CVG_027",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.0,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_027.py"
+  },
+  {
+    "id": "CVG_028",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 2.185190092451564,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_028.py"
+  },
+  {
+    "id": "CVG_029",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.7546253558420265,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_029.py"
+  },
+  {
+    "id": "CVG_030",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.2701400624999999,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_030.py"
+  },
+  {
+    "id": "CVG_031",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.3657717901273807,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_031.py"
+  },
+  {
+    "id": "CVG_032",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.0,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_032.py"
+  },
+  {
+    "id": "CVG_033",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.9999999999999999,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_033.py"
+  },
+  {
+    "id": "CVG_034",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.9999999999999999,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_034.py"
+  },
+  {
+    "id": "CVG_035",
+    "domain": "cv_gaussian",
+    "subdomain": "single_mode",
+    "n_modes": 1,
+    "expected": 0.44038088654399976,
+    "file": "tests/01_cv_gaussian/01_single_mode/test_cvg_035.py"
+  },
+  {
+    "id": "CVG_036",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.023330256994019416,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_036.py"
+  },
+  {
+    "id": "CVG_037",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": -0.0007959776558439241,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_037.py"
+  },
+  {
+    "id": "CVG_038",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.7169939782974266,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_038.py"
+  },
+  {
+    "id": "CVG_039",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.16267089155373105,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_039.py"
+  },
+  {
+    "id": "CVG_040",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": -0.0014526009944098369,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_040.py"
+  },
+  {
+    "id": "CVG_041",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": -0.478581080707827,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_041.py"
+  },
+  {
+    "id": "CVG_042",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": -0.5363239645352583,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_042.py"
+  },
+  {
+    "id": "CVG_043",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.8076358445177364,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_043.py"
+  },
+  {
+    "id": "CVG_044",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.5700249643930184,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_044.py"
+  },
+  {
+    "id": "CVG_045",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.6361854516039908,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_045.py"
+  },
+  {
+    "id": "CVG_046",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.6454034046230969,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_046.py"
+  },
+  {
+    "id": "CVG_047",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": -1.3721145146443543,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_047.py"
+  },
+  {
+    "id": "CVG_048",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 1.4682005140715226,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_048.py"
+  },
+  {
+    "id": "CVG_049",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.8428092703597436,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_049.py"
+  },
+  {
+    "id": "CVG_050",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": -0.2899894011854281,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_050.py"
+  },
+  {
+    "id": "CVG_051",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.7000999258046776,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_051.py"
+  },
+  {
+    "id": "CVG_052",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": -0.5339414146467678,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_052.py"
+  },
+  {
+    "id": "CVG_053",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 1.7110163780651586,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_053.py"
+  },
+  {
+    "id": "CVG_054",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.47006934558197566,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_054.py"
+  },
+  {
+    "id": "CVG_055",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.45414027718742833,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_055.py"
+  },
+  {
+    "id": "CVG_056",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": -1.1654308181031519,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_056.py"
+  },
+  {
+    "id": "CVG_057",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": -0.4029278918653521,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_057.py"
+  },
+  {
+    "id": "CVG_058",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 2.1782176630214507,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_058.py"
+  },
+  {
+    "id": "CVG_059",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 1.792453841216978,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_059.py"
+  },
+  {
+    "id": "CVG_060",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.049901630652225595,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_060.py"
+  },
+  {
+    "id": "CVG_061",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.6727166575038346,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_061.py"
+  },
+  {
+    "id": "CVG_062",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.8695996713050522,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_062.py"
+  },
+  {
+    "id": "CVG_063",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 1.567936073405376,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_063.py"
+  },
+  {
+    "id": "CVG_064",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.39666960502329895,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_064.py"
+  },
+  {
+    "id": "CVG_065",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.37728735732361146,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_065.py"
+  },
+  {
+    "id": "CVG_066",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.3205455801524699,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_066.py"
+  },
+  {
+    "id": "CVG_067",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.8088723977141483,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_067.py"
+  },
+  {
+    "id": "CVG_068",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 1.0154850626192293,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_068.py"
+  },
+  {
+    "id": "CVG_069",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": 0.8091091623781037,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_069.py"
+  },
+  {
+    "id": "CVG_070",
+    "domain": "cv_gaussian",
+    "subdomain": "two_mode_interferometers",
+    "n_modes": 2,
+    "expected": -0.6922002532196047,
+    "file": "tests/01_cv_gaussian/02_two_mode_interferometers/test_cvg_070.py"
+  },
+  {
+    "id": "CVG_071",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 0.37701754287522504,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_071.py"
+  },
+  {
+    "id": "CVG_072",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 0.35479530915392776,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_072.py"
+  },
+  {
+    "id": "CVG_073",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 0.22315764406673913,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_073.py"
+  },
+  {
+    "id": "CVG_074",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 0.6491714521986581,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_074.py"
+  },
+  {
+    "id": "CVG_075",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 1.0000000000000002,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_075.py"
+  },
+  {
+    "id": "CVG_076",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 1.091093492414194,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_076.py"
+  },
+  {
+    "id": "CVG_077",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 1.094897255984919,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_077.py"
+  },
+  {
+    "id": "CVG_078",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": -0.08220841460581652,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_078.py"
+  },
+  {
+    "id": "CVG_079",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 1.166880642117303,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_079.py"
+  },
+  {
+    "id": "CVG_080",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 1.0000000000000002,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_080.py"
+  },
+  {
+    "id": "CVG_081",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 0.10232960860195081,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_081.py"
+  },
+  {
+    "id": "CVG_082",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 0.7178300224088925,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_082.py"
+  },
+  {
+    "id": "CVG_083",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 0.40473695987863395,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_083.py"
+  },
+  {
+    "id": "CVG_084",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 1.0719951093084643,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_084.py"
+  },
+  {
+    "id": "CVG_085",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 3,
+    "expected": 0.9999999999999991,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_085.py"
+  },
+  {
+    "id": "CVG_086",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": -0.06073776467566416,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_086.py"
+  },
+  {
+    "id": "CVG_087",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": 0.9207301372349526,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_087.py"
+  },
+  {
+    "id": "CVG_088",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": -0.3495017775941358,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_088.py"
+  },
+  {
+    "id": "CVG_089",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": 1.1821839482687093,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_089.py"
+  },
+  {
+    "id": "CVG_090",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": 0.9999999999999991,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_090.py"
+  },
+  {
+    "id": "CVG_091",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": 1.5521819645462451,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_091.py"
+  },
+  {
+    "id": "CVG_092",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": 0.4821551415384966,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_092.py"
+  },
+  {
+    "id": "CVG_093",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": -0.5622323091550754,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_093.py"
+  },
+  {
+    "id": "CVG_094",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": 1.0974355326212006,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_094.py"
+  },
+  {
+    "id": "CVG_095",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": 1.0000000000000002,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_095.py"
+  },
+  {
+    "id": "CVG_096",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": 0.7378771547622843,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_096.py"
+  },
+  {
+    "id": "CVG_097",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": 0.1079107384635406,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_097.py"
+  },
+  {
+    "id": "CVG_098",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": 0.4423225395329401,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_098.py"
+  },
+  {
+    "id": "CVG_099",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": 1.1433319079764293,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_099.py"
+  },
+  {
+    "id": "CVG_100",
+    "domain": "cv_gaussian",
+    "subdomain": "multimode_networks",
+    "n_modes": 4,
+    "expected": 1.0000000000000004,
+    "file": "tests/01_cv_gaussian/03_multimode_networks/test_cvg_100.py"
+  },
+  {
+    "id": "CVG_101",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 1,
+    "expected": 0.21645680073509344,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_101.py"
+  },
+  {
+    "id": "CVG_102",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 1,
+    "expected": 1.128576617120645,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_102.py"
+  },
+  {
+    "id": "CVG_103",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 1,
+    "expected": 0.1106591746784249,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_103.py"
+  },
+  {
+    "id": "CVG_104",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 1,
+    "expected": 0.29149909837832033,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_104.py"
+  },
+  {
+    "id": "CVG_105",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 1,
+    "expected": 0.6324945637138635,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_105.py"
+  },
+  {
+    "id": "CVG_106",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 1,
+    "expected": 0.3707278827333942,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_106.py"
+  },
+  {
+    "id": "CVG_107",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 1,
+    "expected": 0.14826901328749553,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_107.py"
+  },
+  {
+    "id": "CVG_108",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 1,
+    "expected": 2.5223259973012073,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_108.py"
+  },
+  {
+    "id": "CVG_109",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 1,
+    "expected": 0.1361129177671882,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_109.py"
+  },
+  {
+    "id": "CVG_110",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 1,
+    "expected": 0.3386275114979199,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_110.py"
+  },
+  {
+    "id": "CVG_111",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 1.4830148020224714,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_111.py"
+  },
+  {
+    "id": "CVG_112",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 0.2516186939423951,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_112.py"
+  },
+  {
+    "id": "CVG_113",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 0.9434119766576554,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_113.py"
+  },
+  {
+    "id": "CVG_114",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 0.08015675645039422,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_114.py"
+  },
+  {
+    "id": "CVG_115",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 0.058492630447879,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_115.py"
+  },
+  {
+    "id": "CVG_116",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 0.03571966332539345,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_116.py"
+  },
+  {
+    "id": "CVG_117",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 0.5282587946204974,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_117.py"
+  },
+  {
+    "id": "CVG_118",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 0.0719054387057052,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_118.py"
+  },
+  {
+    "id": "CVG_119",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 0.03328731152484221,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_119.py"
+  },
+  {
+    "id": "CVG_120",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 0.02271162981600683,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_120.py"
+  },
+  {
+    "id": "CVG_121",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": -5.551115123125783e-17,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_121.py"
+  },
+  {
+    "id": "CVG_122",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 1.0,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_122.py"
+  },
+  {
+    "id": "CVG_123",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": -2.220446049250313e-16,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_123.py"
+  },
+  {
+    "id": "CVG_124",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 1.0000000000000004,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_124.py"
+  },
+  {
+    "id": "CVG_125",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": -1.1102230246251565e-16,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_125.py"
+  },
+  {
+    "id": "CVG_126",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 0.9999999999999999,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_126.py"
+  },
+  {
+    "id": "CVG_127",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 0.0,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_127.py"
+  },
+  {
+    "id": "CVG_128",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 0.9999999999999998,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_128.py"
+  },
+  {
+    "id": "CVG_129",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": -2.220446049250313e-16,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_129.py"
+  },
+  {
+    "id": "CVG_130",
+    "domain": "cv_gaussian",
+    "subdomain": "non_commutativity_and_identities",
+    "n_modes": 2,
+    "expected": 0.9999999999999997,
+    "file": "tests/01_cv_gaussian/04_non_commutativity_and_identities/test_cvg_130.py"
+  },
+  {
+    "id": "FOCK_001",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.7358916069191499,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_001.py"
+  },
+  {
+    "id": "FOCK_002",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.5888629708211796,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_002.py"
+  },
+  {
+    "id": "FOCK_003",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.6066607451001305,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_003.py"
+  },
+  {
+    "id": "FOCK_004",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.09520248540099997,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_004.py"
+  },
+  {
+    "id": "FOCK_005",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": -1.080931676579004,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_005.py"
+  },
+  {
+    "id": "FOCK_006",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.00047311406538045236,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_006.py"
+  },
+  {
+    "id": "FOCK_007",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.14533197309479348,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_007.py"
+  },
+  {
+    "id": "FOCK_008",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.1992108605823705,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_008.py"
+  },
+  {
+    "id": "FOCK_009",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 2.852218846786871,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_009.py"
+  },
+  {
+    "id": "FOCK_010",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.09816758025153319,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_010.py"
+  },
+  {
+    "id": "FOCK_011",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.19168319308551668,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_011.py"
+  },
+  {
+    "id": "FOCK_012",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.1379307178513977,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_012.py"
+  },
+  {
+    "id": "FOCK_013",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.011525835638321187,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_013.py"
+  },
+  {
+    "id": "FOCK_014",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 1.154689609635347,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_014.py"
+  },
+  {
+    "id": "FOCK_015",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.5921994517576467,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_015.py"
+  },
+  {
+    "id": "FOCK_016",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.9803898964694487,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_016.py"
+  },
+  {
+    "id": "FOCK_017",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.629808240720487,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_017.py"
+  },
+  {
+    "id": "FOCK_018",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.27437008908644384,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_018.py"
+  },
+  {
+    "id": "FOCK_019",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.39284556671160653,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_019.py"
+  },
+  {
+    "id": "FOCK_020",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": -0.7804477842668184,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_020.py"
+  },
+  {
+    "id": "FOCK_021",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.04677566162458768,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_021.py"
+  },
+  {
+    "id": "FOCK_022",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.05348178959319078,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_022.py"
+  },
+  {
+    "id": "FOCK_023",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.1606599912514667,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_023.py"
+  },
+  {
+    "id": "FOCK_024",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 2.087307248482152,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_024.py"
+  },
+  {
+    "id": "FOCK_025",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 1.0649369322361244,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_025.py"
+  },
+  {
+    "id": "FOCK_026",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.01418037246880016,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_026.py"
+  },
+  {
+    "id": "FOCK_027",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.0200987937549248,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_027.py"
+  },
+  {
+    "id": "FOCK_028",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.0006703922904792161,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_028.py"
+  },
+  {
+    "id": "FOCK_029",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 1.2581370640152914,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_029.py"
+  },
+  {
+    "id": "FOCK_030",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": -0.16002792199398197,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_030.py"
+  },
+  {
+    "id": "FOCK_031",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.9164914457730253,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_031.py"
+  },
+  {
+    "id": "FOCK_032",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.5212118020693971,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_032.py"
+  },
+  {
+    "id": "FOCK_033",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.40909143779398854,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_033.py"
+  },
+  {
+    "id": "FOCK_034",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": 0.02354475424900001,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_034.py"
+  },
+  {
+    "id": "FOCK_035",
+    "domain": "cv_fock",
+    "subdomain": "fock_prep_and_gaussian_gates",
+    "n_modes": 1,
+    "expected": -0.40387864540203694,
+    "file": "tests/02_cv_fock/01_fock_prep_and_gaussian_gates/test_fock_035.py"
+  },
+  {
+    "id": "FOCK_036",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": -0.17636927539355934,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_036.py"
+  },
+  {
+    "id": "FOCK_037",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.1760397976647387,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_037.py"
+  },
+  {
+    "id": "FOCK_038",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.06788069033541375,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_038.py"
+  },
+  {
+    "id": "FOCK_039",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.078956639296175,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_039.py"
+  },
+  {
+    "id": "FOCK_040",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.8335869485445867,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_040.py"
+  },
+  {
+    "id": "FOCK_041",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.2811566578286181,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_041.py"
+  },
+  {
+    "id": "FOCK_042",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": -0.6611038146546431,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_042.py"
+  },
+  {
+    "id": "FOCK_043",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 3.582131443001569e-05,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_043.py"
+  },
+  {
+    "id": "FOCK_044",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.12427162801524824,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_044.py"
+  },
+  {
+    "id": "FOCK_045",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 1.3307589755060851,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_045.py"
+  },
+  {
+    "id": "FOCK_046",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.007555238900407595,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_046.py"
+  },
+  {
+    "id": "FOCK_047",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.18994375890059514,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_047.py"
+  },
+  {
+    "id": "FOCK_048",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": -0.5625520680549253,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_048.py"
+  },
+  {
+    "id": "FOCK_049",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.26627351233320445,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_049.py"
+  },
+  {
+    "id": "FOCK_050",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.07738603855179979,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_050.py"
+  },
+  {
+    "id": "FOCK_051",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": -0.9114082118403759,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_051.py"
+  },
+  {
+    "id": "FOCK_052",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.9842405974192754,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_052.py"
+  },
+  {
+    "id": "FOCK_053",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.21724320488966464,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_053.py"
+  },
+  {
+    "id": "FOCK_054",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 1.1519860477397106,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_054.py"
+  },
+  {
+    "id": "FOCK_055",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.00155290428007735,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_055.py"
+  },
+  {
+    "id": "FOCK_056",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": -0.18839235464919613,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_056.py"
+  },
+  {
+    "id": "FOCK_057",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.007335883065366213,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_057.py"
+  },
+  {
+    "id": "FOCK_058",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": -0.03592377002469031,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_058.py"
+  },
+  {
+    "id": "FOCK_059",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.003309862758850682,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_059.py"
+  },
+  {
+    "id": "FOCK_060",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.2550775611918168,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_060.py"
+  },
+  {
+    "id": "FOCK_061",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.0010250302658376417,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_061.py"
+  },
+  {
+    "id": "FOCK_062",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.0983021833062924,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_062.py"
+  },
+  {
+    "id": "FOCK_063",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.005936040293399205,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_063.py"
+  },
+  {
+    "id": "FOCK_064",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.163162592099626,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_064.py"
+  },
+  {
+    "id": "FOCK_065",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.005093162969324646,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_065.py"
+  },
+  {
+    "id": "FOCK_066",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.07709391957725213,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_066.py"
+  },
+  {
+    "id": "FOCK_067",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.00032943960187309883,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_067.py"
+  },
+  {
+    "id": "FOCK_068",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.06960067512821419,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_068.py"
+  },
+  {
+    "id": "FOCK_069",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.006970671685729002,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_069.py"
+  },
+  {
+    "id": "FOCK_070",
+    "domain": "cv_fock",
+    "subdomain": "non_gaussian_kerr_cubic",
+    "n_modes": 1,
+    "expected": 0.04092583606302353,
+    "file": "tests/02_cv_fock/02_non_gaussian_kerr_cubic/test_fock_070.py"
+  },
+  {
+    "id": "FOCK_071",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 1.067949043183522e-13,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_071.py"
+  },
+  {
+    "id": "FOCK_072",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.040932207451833236,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_072.py"
+  },
+  {
+    "id": "FOCK_073",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.2305140295848024,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_073.py"
+  },
+  {
+    "id": "FOCK_074",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.10591062803231059,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_074.py"
+  },
+  {
+    "id": "FOCK_075",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.3108533785832166,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_075.py"
+  },
+  {
+    "id": "FOCK_076",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 2.567996574589683e-05,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_076.py"
+  },
+  {
+    "id": "FOCK_077",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.4271202574861157,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_077.py"
+  },
+  {
+    "id": "FOCK_078",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.0027673165273806688,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_078.py"
+  },
+  {
+    "id": "FOCK_079",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.0014379240656809376,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_079.py"
+  },
+  {
+    "id": "FOCK_080",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.15680774751945223,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_080.py"
+  },
+  {
+    "id": "FOCK_081",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": -0.4763807067566734,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_081.py"
+  },
+  {
+    "id": "FOCK_082",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.0005055395599837787,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_082.py"
+  },
+  {
+    "id": "FOCK_083",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.33081967016071895,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_083.py"
+  },
+  {
+    "id": "FOCK_084",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.0036910827471087113,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_084.py"
+  },
+  {
+    "id": "FOCK_085",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": -0.48027011288259813,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_085.py"
+  },
+  {
+    "id": "FOCK_086",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.0013836461418258316,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_086.py"
+  },
+  {
+    "id": "FOCK_087",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": -0.5410951685021894,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_087.py"
+  },
+  {
+    "id": "FOCK_088",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.00721286579999334,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_088.py"
+  },
+  {
+    "id": "FOCK_089",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.09163806526565343,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_089.py"
+  },
+  {
+    "id": "FOCK_090",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.0005724961895010077,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_090.py"
+  },
+  {
+    "id": "FOCK_091",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.3018600558628852,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_091.py"
+  },
+  {
+    "id": "FOCK_092",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.891818012971164,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_092.py"
+  },
+  {
+    "id": "FOCK_093",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.9407096525964195,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_093.py"
+  },
+  {
+    "id": "FOCK_094",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.3596625250572725,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_094.py"
+  },
+  {
+    "id": "FOCK_095",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.8602308272949654,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_095.py"
+  },
+  {
+    "id": "FOCK_096",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.8639373949831993,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_096.py"
+  },
+  {
+    "id": "FOCK_097",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.9589909857421018,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_097.py"
+  },
+  {
+    "id": "FOCK_098",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.6394915192275592,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_098.py"
+  },
+  {
+    "id": "FOCK_099",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.23108590237948726,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_099.py"
+  },
+  {
+    "id": "FOCK_100",
+    "domain": "cv_fock",
+    "subdomain": "two_mode_fock_interference",
+    "n_modes": 2,
+    "expected": 0.3581751222085372,
+    "file": "tests/02_cv_fock/03_two_mode_fock_interference/test_fock_100.py"
+  },
+  {
+    "id": "FOCK_101",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 2,
+    "expected": 0.8872012986659438,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_101.py"
+  },
+  {
+    "id": "FOCK_102",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 2,
+    "expected": 0.25968968734797027,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_102.py"
+  },
+  {
+    "id": "FOCK_103",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 2,
+    "expected": 2.7883257042024034,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_103.py"
+  },
+  {
+    "id": "FOCK_104",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 2,
+    "expected": 0.6820248695123956,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_104.py"
+  },
+  {
+    "id": "FOCK_105",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 2,
+    "expected": 1.6567163835829066,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_105.py"
+  },
+  {
+    "id": "FOCK_106",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 2,
+    "expected": 0.18431551034572896,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_106.py"
+  },
+  {
+    "id": "FOCK_107",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 2,
+    "expected": 0.48548020492413485,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_107.py"
+  },
+  {
+    "id": "FOCK_108",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 2,
+    "expected": 0.8929117201582195,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_108.py"
+  },
+  {
+    "id": "FOCK_109",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 2,
+    "expected": 2.2388314196406855,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_109.py"
+  },
+  {
+    "id": "FOCK_110",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 2,
+    "expected": 0.9160391815351367,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_110.py"
+  },
+  {
+    "id": "FOCK_111",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 1,
+    "expected": 0.645690088261801,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_111.py"
+  },
+  {
+    "id": "FOCK_112",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 1,
+    "expected": 0.044191418999075076,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_112.py"
+  },
+  {
+    "id": "FOCK_113",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 1,
+    "expected": 0.021226275529104832,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_113.py"
+  },
+  {
+    "id": "FOCK_114",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 1,
+    "expected": 0.11700242067513039,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_114.py"
+  },
+  {
+    "id": "FOCK_115",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 1,
+    "expected": 0.2888492641832556,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_115.py"
+  },
+  {
+    "id": "FOCK_116",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 1,
+    "expected": 0.09988393694465253,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_116.py"
+  },
+  {
+    "id": "FOCK_117",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 1,
+    "expected": 0.4023094257591986,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_117.py"
+  },
+  {
+    "id": "FOCK_118",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 1,
+    "expected": 0.06961845792793162,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_118.py"
+  },
+  {
+    "id": "FOCK_119",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 1,
+    "expected": 0.5404406841666178,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_119.py"
+  },
+  {
+    "id": "FOCK_120",
+    "domain": "cv_fock",
+    "subdomain": "loss_and_cutoff_checks",
+    "n_modes": 1,
+    "expected": 0.14018699337363155,
+    "file": "tests/02_cv_fock/04_loss_and_cutoff_checks/test_fock_120.py"
+  },
+  {
+    "id": "LOQC_001",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.9999999999999694,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_001.py"
+  },
+  {
+    "id": "LOQC_002",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.9999999999999996,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_002.py"
+  },
+  {
+    "id": "LOQC_003",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.49999983660255165,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_003.py"
+  },
+  {
+    "id": "LOQC_004",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.999999999999863,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_004.py"
+  },
+  {
+    "id": "LOQC_005",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.49999983660260505,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_005.py"
+  },
+  {
+    "id": "LOQC_006",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.8685075527801457,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_006.py"
+  },
+  {
+    "id": "LOQC_007",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.2025964189022482,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_007.py"
+  },
+  {
+    "id": "LOQC_008",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.940862968514202,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_008.py"
+  },
+  {
+    "id": "LOQC_009",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.29522894624759455,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_009.py"
+  },
+  {
+    "id": "LOQC_010",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.7077197574023854,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_010.py"
+  },
+  {
+    "id": "LOQC_011",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.3979086854782799,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_011.py"
+  },
+  {
+    "id": "LOQC_012",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.2218756509767832,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_012.py"
+  },
+  {
+    "id": "LOQC_013",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.07916522491392768,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_013.py"
+  },
+  {
+    "id": "LOQC_014",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.6842619075521587,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_014.py"
+  },
+  {
+    "id": "LOQC_015",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.04790624918505347,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_015.py"
+  },
+  {
+    "id": "LOQC_016",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.9482103956153579,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_016.py"
+  },
+  {
+    "id": "LOQC_017",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.5774215485596701,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_017.py"
+  },
+  {
+    "id": "LOQC_018",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.1682051775276792,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_018.py"
+  },
+  {
+    "id": "LOQC_019",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.5326209569599767,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_019.py"
+  },
+  {
+    "id": "LOQC_020",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 2,
+    "expected": 0.7614114855081535,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_020.py"
+  },
+  {
+    "id": "LOQC_021",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.0,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_021.py"
+  },
+  {
+    "id": "LOQC_022",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.0,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_022.py"
+  },
+  {
+    "id": "LOQC_023",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.6303928090479649,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_023.py"
+  },
+  {
+    "id": "LOQC_024",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.0,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_024.py"
+  },
+  {
+    "id": "LOQC_025",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.21560407390213648,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_025.py"
+  },
+  {
+    "id": "LOQC_026",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.7848098262747899,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_026.py"
+  },
+  {
+    "id": "LOQC_027",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.0,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_027.py"
+  },
+  {
+    "id": "LOQC_028",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.8997713165644615,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_028.py"
+  },
+  {
+    "id": "LOQC_029",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.3751707007623495,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_029.py"
+  },
+  {
+    "id": "LOQC_030",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.0,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_030.py"
+  },
+  {
+    "id": "LOQC_031",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.0,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_031.py"
+  },
+  {
+    "id": "LOQC_032",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.8084441120996276,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_032.py"
+  },
+  {
+    "id": "LOQC_033",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.0,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_033.py"
+  },
+  {
+    "id": "LOQC_034",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.0,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_034.py"
+  },
+  {
+    "id": "LOQC_035",
+    "domain": "dv_loqc",
+    "subdomain": "mzi_and_dual_rail",
+    "n_modes": 3,
+    "expected": 0.006304686091261765,
+    "file": "tests/03_dv_linear_optics_perceval/01_mzi_and_dual_rail/test_loqc_035.py"
+  },
+  {
+    "id": "LOQC_036",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 2,
+    "expected": 1.0,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_036.py"
+  },
+  {
+    "id": "LOQC_037",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 2,
+    "expected": 0.03968652700680689,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_037.py"
+  },
+  {
+    "id": "LOQC_038",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 2,
+    "expected": 0.7077072011274783,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_038.py"
+  },
+  {
+    "id": "LOQC_039",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 2,
+    "expected": 0.28557871133338075,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_039.py"
+  },
+  {
+    "id": "LOQC_040",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 2,
+    "expected": 0.17256988135019238,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_040.py"
+  },
+  {
+    "id": "LOQC_041",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 2,
+    "expected": 0.48987329119630896,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_041.py"
+  },
+  {
+    "id": "LOQC_042",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 2,
+    "expected": 1.0679490450848162e-13,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_042.py"
+  },
+  {
+    "id": "LOQC_043",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 2,
+    "expected": 0.4137153063000085,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_043.py"
+  },
+  {
+    "id": "LOQC_044",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 2,
+    "expected": 0.4288429202175053,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_044.py"
+  },
+  {
+    "id": "LOQC_045",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 2,
+    "expected": 0.1461462418833338,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_045.py"
+  },
+  {
+    "id": "LOQC_046",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 2,
+    "expected": 0.9206265926290718,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_046.py"
+  },
+  {
+    "id": "LOQC_047",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 2,
+    "expected": 6.000001562504542e-14,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_047.py"
+  },
+  {
+    "id": "LOQC_048",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 3,
+    "expected": 0.1111111124632531,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_048.py"
+  },
+  {
+    "id": "LOQC_049",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 3,
+    "expected": 0.222222223469875,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_049.py"
+  },
+  {
+    "id": "LOQC_050",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 3,
+    "expected": 0.11111110788593574,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_050.py"
+  },
+  {
+    "id": "LOQC_051",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 3,
+    "expected": 0.22222222107750428,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_051.py"
+  },
+  {
+    "id": "LOQC_052",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 3,
+    "expected": 0.11111111246325306,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_052.py"
+  },
+  {
+    "id": "LOQC_053",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 3,
+    "expected": 0.22222222107750428,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_053.py"
+  },
+  {
+    "id": "LOQC_054",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 3,
+    "expected": 0.3333333313558109,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_054.py"
+  },
+  {
+    "id": "LOQC_055",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 3,
+    "expected": 0.22222222409370193,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_055.py"
+  },
+  {
+    "id": "LOQC_056",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 3,
+    "expected": 2.2222222318472962e-17,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_056.py"
+  },
+  {
+    "id": "LOQC_057",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 3,
+    "expected": 0.22222221930896005,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_057.py"
+  },
+  {
+    "id": "LOQC_058",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 3,
+    "expected": 0.22222221930896016,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_058.py"
+  },
+  {
+    "id": "LOQC_059",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 3,
+    "expected": 3.1826611863935952e-18,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_059.py"
+  },
+  {
+    "id": "LOQC_060",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 4,
+    "expected": 0.3661942317112536,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_060.py"
+  },
+  {
+    "id": "LOQC_061",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 4,
+    "expected": 0.05309691183120933,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_061.py"
+  },
+  {
+    "id": "LOQC_062",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 4,
+    "expected": 0.6675519286756301,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_062.py"
+  },
+  {
+    "id": "LOQC_063",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 4,
+    "expected": 0.20159156196513586,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_063.py"
+  },
+  {
+    "id": "LOQC_064",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 4,
+    "expected": 0.00487707491834952,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_064.py"
+  },
+  {
+    "id": "LOQC_065",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 4,
+    "expected": 0.13474634727042578,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_065.py"
+  },
+  {
+    "id": "LOQC_066",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 4,
+    "expected": 0.004479455899515427,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_066.py"
+  },
+  {
+    "id": "LOQC_067",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 4,
+    "expected": 0.1747690328045881,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_067.py"
+  },
+  {
+    "id": "LOQC_068",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 4,
+    "expected": 0.04584691221209165,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_068.py"
+  },
+  {
+    "id": "LOQC_069",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 4,
+    "expected": 0.001292294248146279,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_069.py"
+  },
+  {
+    "id": "LOQC_070",
+    "domain": "dv_loqc",
+    "subdomain": "hom_and_multiphoton",
+    "n_modes": 4,
+    "expected": 0.13646324408167862,
+    "file": "tests/03_dv_linear_optics_perceval/02_hom_and_multiphoton/test_loqc_070.py"
+  },
+  {
+    "id": "LOQC_071",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 3,
+    "expected": 0.015274798972785419,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_071.py"
+  },
+  {
+    "id": "LOQC_072",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 3,
+    "expected": 0.0652739928586868,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_072.py"
+  },
+  {
+    "id": "LOQC_073",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 3,
+    "expected": 0.24773884136413124,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_073.py"
+  },
+  {
+    "id": "LOQC_074",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 3,
+    "expected": 0.06606867832479502,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_074.py"
+  },
+  {
+    "id": "LOQC_075",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 3,
+    "expected": 0.1306605087556499,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_075.py"
+  },
+  {
+    "id": "LOQC_076",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 3,
+    "expected": 0.15495005628220232,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_076.py"
+  },
+  {
+    "id": "LOQC_077",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 3,
+    "expected": 0.013325306090554635,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_077.py"
+  },
+  {
+    "id": "LOQC_078",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 3,
+    "expected": 0.11779385601422154,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_078.py"
+  },
+  {
+    "id": "LOQC_079",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 3,
+    "expected": 0.07661168076034826,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_079.py"
+  },
+  {
+    "id": "LOQC_080",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 3,
+    "expected": 0.06819685737246646,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_080.py"
+  },
+  {
+    "id": "LOQC_081",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 4,
+    "expected": 0.12930808640945662,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_081.py"
+  },
+  {
+    "id": "LOQC_082",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 4,
+    "expected": 0.05487180579018059,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_082.py"
+  },
+  {
+    "id": "LOQC_083",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 4,
+    "expected": 0.04397985070379824,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_083.py"
+  },
+  {
+    "id": "LOQC_084",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 4,
+    "expected": 0.03648454627816593,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_084.py"
+  },
+  {
+    "id": "LOQC_085",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 4,
+    "expected": 0.051643127333160774,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_085.py"
+  },
+  {
+    "id": "LOQC_086",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 4,
+    "expected": 0.013295229107288527,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_086.py"
+  },
+  {
+    "id": "LOQC_087",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 4,
+    "expected": 0.005613674516699279,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_087.py"
+  },
+  {
+    "id": "LOQC_088",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 4,
+    "expected": 0.11943211517011598,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_088.py"
+  },
+  {
+    "id": "LOQC_089",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 4,
+    "expected": 0.013110834459969654,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_089.py"
+  },
+  {
+    "id": "LOQC_090",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 4,
+    "expected": 0.0044338309805766725,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_090.py"
+  },
+  {
+    "id": "LOQC_091",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 5,
+    "expected": 0.030155742253501826,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_091.py"
+  },
+  {
+    "id": "LOQC_092",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 5,
+    "expected": 0.01833867600921282,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_092.py"
+  },
+  {
+    "id": "LOQC_093",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 5,
+    "expected": 0.08840700329167127,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_093.py"
+  },
+  {
+    "id": "LOQC_094",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 5,
+    "expected": 0.00015357788543130592,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_094.py"
+  },
+  {
+    "id": "LOQC_095",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 5,
+    "expected": 0.0003496106923027731,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_095.py"
+  },
+  {
+    "id": "LOQC_096",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 5,
+    "expected": 0.023130799967342363,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_096.py"
+  },
+  {
+    "id": "LOQC_097",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 5,
+    "expected": 0.007289718910575636,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_097.py"
+  },
+  {
+    "id": "LOQC_098",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 5,
+    "expected": 0.00017041146585216682,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_098.py"
+  },
+  {
+    "id": "LOQC_099",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 5,
+    "expected": 4.1089375739624506e-05,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_099.py"
+  },
+  {
+    "id": "LOQC_100",
+    "domain": "dv_loqc",
+    "subdomain": "boson_sampling_permanents",
+    "n_modes": 5,
+    "expected": 0.0003007212683397216,
+    "file": "tests/03_dv_linear_optics_perceval/03_boson_sampling_permanents/test_loqc_100.py"
+  },
+  {
+    "id": "LOQC_101",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.1111111099322914,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_101.py"
+  },
+  {
+    "id": "LOQC_102",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 3.5796149612167962e-19,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_102.py"
+  },
+  {
+    "id": "LOQC_103",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.1111111099322914,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_103.py"
+  },
+  {
+    "id": "LOQC_104",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 3.5796149612167962e-19,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_104.py"
+  },
+  {
+    "id": "LOQC_105",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.11111111170052096,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_105.py"
+  },
+  {
+    "id": "LOQC_106",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 2.8669430684391115e-18,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_106.py"
+  },
+  {
+    "id": "LOQC_107",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.11111111170052096,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_107.py"
+  },
+  {
+    "id": "LOQC_108",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 1.4201660227963297e-17,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_108.py"
+  },
+  {
+    "id": "LOQC_109",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.22222222092056707,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_109.py"
+  },
+  {
+    "id": "LOQC_110",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.22222222163281233,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_110.py"
+  },
+  {
+    "id": "LOQC_111",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.11111111046028356,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_111.py"
+  },
+  {
+    "id": "LOQC_112",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.11111111046028356,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_112.py"
+  },
+  {
+    "id": "LOQC_113",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.055555554788084396,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_113.py"
+  },
+  {
+    "id": "LOQC_114",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.05555555602832177,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_114.py"
+  },
+  {
+    "id": "LOQC_115",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 1.7898074748718805e-19,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_115.py"
+  },
+  {
+    "id": "LOQC_116",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 1.4334716686702318e-18,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_116.py"
+  },
+  {
+    "id": "LOQC_117",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.055555554788084396,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_117.py"
+  },
+  {
+    "id": "LOQC_118",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.055555556028321774,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_118.py"
+  },
+  {
+    "id": "LOQC_119",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.05555555514420698,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_119.py"
+  },
+  {
+    "id": "LOQC_120",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 6,
+    "expected": 0.055555555672199164,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_120.py"
+  },
+  {
+    "id": "LOQC_121",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 4,
+    "expected": 0.1314254849305827,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_121.py"
+  },
+  {
+    "id": "LOQC_122",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 4,
+    "expected": 2.3559499656401407e-05,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_122.py"
+  },
+  {
+    "id": "LOQC_123",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 4,
+    "expected": 0.07889528609352132,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_123.py"
+  },
+  {
+    "id": "LOQC_124",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 4,
+    "expected": 0.16896598776347624,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_124.py"
+  },
+  {
+    "id": "LOQC_125",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 4,
+    "expected": 0.04589398132348998,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_125.py"
+  },
+  {
+    "id": "LOQC_126",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 4,
+    "expected": 0.035657920209816237,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_126.py"
+  },
+  {
+    "id": "LOQC_127",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 4,
+    "expected": 0.23116825361667614,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_127.py"
+  },
+  {
+    "id": "LOQC_128",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 4,
+    "expected": 0.005023138317878924,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_128.py"
+  },
+  {
+    "id": "LOQC_129",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 4,
+    "expected": 0.056709588163607196,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_129.py"
+  },
+  {
+    "id": "LOQC_130",
+    "domain": "dv_loqc",
+    "subdomain": "loqc_gates_and_heralding",
+    "n_modes": 4,
+    "expected": 0.011451240193741451,
+    "file": "tests/03_dv_linear_optics_perceval/04_loqc_gates_and_heralding/test_loqc_130.py"
+  },
+  {
+    "id": "QUBIT_001",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 1.1770191366358604,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_001.py"
+  },
+  {
+    "id": "QUBIT_002",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.023804639989860044,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_002.py"
+  },
+  {
+    "id": "QUBIT_003",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_003.py"
+  },
+  {
+    "id": "QUBIT_004",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.0325301756397296,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_004.py"
+  },
+  {
+    "id": "QUBIT_005",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.7649557808678826,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_005.py"
+  },
+  {
+    "id": "QUBIT_006",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_006.py"
+  },
+  {
+    "id": "QUBIT_007",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 1.6653345369377348e-16,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_007.py"
+  },
+  {
+    "id": "QUBIT_008",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.9132588151870722,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_008.py"
+  },
+  {
+    "id": "QUBIT_009",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_009.py"
+  },
+  {
+    "id": "QUBIT_010",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.19562627118835282,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_010.py"
+  },
+  {
+    "id": "QUBIT_011",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 1.4110731934121845,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_011.py"
+  },
+  {
+    "id": "QUBIT_012",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.054919252442757666,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_012.py"
+  },
+  {
+    "id": "QUBIT_013",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.3684212629018334,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_013.py"
+  },
+  {
+    "id": "QUBIT_014",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.6765109319204257,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_014.py"
+  },
+  {
+    "id": "QUBIT_015",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_015.py"
+  },
+  {
+    "id": "QUBIT_016",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.8894416113416445,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_016.py"
+  },
+  {
+    "id": "QUBIT_017",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 1.5493864598777067,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_017.py"
+  },
+  {
+    "id": "QUBIT_018",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_018.py"
+  },
+  {
+    "id": "QUBIT_019",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.3943102632939637,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_019.py"
+  },
+  {
+    "id": "QUBIT_020",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.8021934803205796,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_020.py"
+  },
+  {
+    "id": "QUBIT_021",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_021.py"
+  },
+  {
+    "id": "QUBIT_022",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 1.1102230246251565e-16,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_022.py"
+  },
+  {
+    "id": "QUBIT_023",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.29483262612200345,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_023.py"
+  },
+  {
+    "id": "QUBIT_024",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_024.py"
+  },
+  {
+    "id": "QUBIT_025",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.96546361941723,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_025.py"
+  },
+  {
+    "id": "QUBIT_026",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.18968108987902266,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_026.py"
+  },
+  {
+    "id": "QUBIT_027",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.21838153018026085,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_027.py"
+  },
+  {
+    "id": "QUBIT_028",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.9802470936955264,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_028.py"
+  },
+  {
+    "id": "QUBIT_029",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.75659274924551,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_029.py"
+  },
+  {
+    "id": "QUBIT_030",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_030.py"
+  },
+  {
+    "id": "QUBIT_031",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.009471071163699052,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_031.py"
+  },
+  {
+    "id": "QUBIT_032",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.23044049317644277,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_032.py"
+  },
+  {
+    "id": "QUBIT_033",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_033.py"
+  },
+  {
+    "id": "QUBIT_034",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.42622521152546766,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_034.py"
+  },
+  {
+    "id": "QUBIT_035",
+    "domain": "qubit",
+    "subdomain": "single_qubit_non_commutativity",
+    "n_wires": 1,
+    "expected": 0.20327247253697922,
+    "file": "tests/04_qubit_pennylane_dropin/01_single_qubit_non_commutativity/test_qubit_035.py"
+  },
+  {
+    "id": "QUBIT_036",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 2,
+    "expected": 0.00037395556931801854,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_036.py"
+  },
+  {
+    "id": "QUBIT_037",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 2,
+    "expected": 0.8638428266672796,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_037.py"
+  },
+  {
+    "id": "QUBIT_038",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 2,
+    "expected": -0.06055366505628156,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_038.py"
+  },
+  {
+    "id": "QUBIT_039",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 2,
+    "expected": 0.2122766240168947,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_039.py"
+  },
+  {
+    "id": "QUBIT_040",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 2,
+    "expected": 0.005248914646055758,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_040.py"
+  },
+  {
+    "id": "QUBIT_041",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 2,
+    "expected": 0.9587890848502587,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_041.py"
+  },
+  {
+    "id": "QUBIT_042",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 2,
+    "expected": -0.5325376041682558,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_042.py"
+  },
+  {
+    "id": "QUBIT_043",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 2,
+    "expected": 0.3842242254541125,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_043.py"
+  },
+  {
+    "id": "QUBIT_044",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 2,
+    "expected": 0.0015935814911881563,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_044.py"
+  },
+  {
+    "id": "QUBIT_045",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 2,
+    "expected": 0.3564785704271246,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_045.py"
+  },
+  {
+    "id": "QUBIT_046",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 3,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_046.py"
+  },
+  {
+    "id": "QUBIT_047",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 3,
+    "expected": -0.3701120873188843,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_047.py"
+  },
+  {
+    "id": "QUBIT_048",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 3,
+    "expected": 1.0,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_048.py"
+  },
+  {
+    "id": "QUBIT_049",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 3,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_049.py"
+  },
+  {
+    "id": "QUBIT_050",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 3,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_050.py"
+  },
+  {
+    "id": "QUBIT_051",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 3,
+    "expected": -0.6045004930251541,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_051.py"
+  },
+  {
+    "id": "QUBIT_052",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 3,
+    "expected": 1.0,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_052.py"
+  },
+  {
+    "id": "QUBIT_053",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 3,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_053.py"
+  },
+  {
+    "id": "QUBIT_054",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 3,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_054.py"
+  },
+  {
+    "id": "QUBIT_055",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 3,
+    "expected": 0.6996091378234987,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_055.py"
+  },
+  {
+    "id": "QUBIT_056",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 3,
+    "expected": 1.0,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_056.py"
+  },
+  {
+    "id": "QUBIT_057",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 3,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_057.py"
+  },
+  {
+    "id": "QUBIT_058",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 4,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_058.py"
+  },
+  {
+    "id": "QUBIT_059",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 4,
+    "expected": 0.002165094712480486,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_059.py"
+  },
+  {
+    "id": "QUBIT_060",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 4,
+    "expected": 0.31954284176862313,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_060.py"
+  },
+  {
+    "id": "QUBIT_061",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 4,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_061.py"
+  },
+  {
+    "id": "QUBIT_062",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 4,
+    "expected": 0.21633452923971896,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_062.py"
+  },
+  {
+    "id": "QUBIT_063",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 4,
+    "expected": 0.42197305168223403,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_063.py"
+  },
+  {
+    "id": "QUBIT_064",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 4,
+    "expected": -3.469446951953614e-18,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_064.py"
+  },
+  {
+    "id": "QUBIT_065",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 4,
+    "expected": 3.664174958604335e-06,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_065.py"
+  },
+  {
+    "id": "QUBIT_066",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 4,
+    "expected": -0.3257063684789396,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_066.py"
+  },
+  {
+    "id": "QUBIT_067",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 4,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_067.py"
+  },
+  {
+    "id": "QUBIT_068",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 4,
+    "expected": 8.126222573633606e-05,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_068.py"
+  },
+  {
+    "id": "QUBIT_069",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 4,
+    "expected": -0.770652454611008,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_069.py"
+  },
+  {
+    "id": "QUBIT_070",
+    "domain": "qubit",
+    "subdomain": "multiqubit_entanglement",
+    "n_wires": 4,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/02_multiqubit_entanglement/test_qubit_070.py"
+  },
+  {
+    "id": "QUBIT_071",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": 0.5226782100536862,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_071.py"
+  },
+  {
+    "id": "QUBIT_072",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": -0.6876791025772534,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_072.py"
+  },
+  {
+    "id": "QUBIT_073",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": 0.6388276681077166,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_073.py"
+  },
+  {
+    "id": "QUBIT_074",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": 0.6661839337302023,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_074.py"
+  },
+  {
+    "id": "QUBIT_075",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": 0.43494417574076,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_075.py"
+  },
+  {
+    "id": "QUBIT_076",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": -0.6969335770401628,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_076.py"
+  },
+  {
+    "id": "QUBIT_077",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": 0.0039195019980333146,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_077.py"
+  },
+  {
+    "id": "QUBIT_078",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": -0.7330101077920559,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_078.py"
+  },
+  {
+    "id": "QUBIT_079",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": 0.4993679142864005,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_079.py"
+  },
+  {
+    "id": "QUBIT_080",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": -0.9559453560108631,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_080.py"
+  },
+  {
+    "id": "QUBIT_081",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": 0.518655700410036,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_081.py"
+  },
+  {
+    "id": "QUBIT_082",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": 1.1954024715477827,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_082.py"
+  },
+  {
+    "id": "QUBIT_083",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": 0.8435071807524255,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_083.py"
+  },
+  {
+    "id": "QUBIT_084",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": -0.123826877994102,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_084.py"
+  },
+  {
+    "id": "QUBIT_085",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": -0.26184341778247266,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_085.py"
+  },
+  {
+    "id": "QUBIT_086",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": 0.8485785908385302,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_086.py"
+  },
+  {
+    "id": "QUBIT_087",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": -0.3512950642090372,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_087.py"
+  },
+  {
+    "id": "QUBIT_088",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": 1.4064242972051912,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_088.py"
+  },
+  {
+    "id": "QUBIT_089",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": -0.07394630561770946,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_089.py"
+  },
+  {
+    "id": "QUBIT_090",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": -0.0046005565198280335,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_090.py"
+  },
+  {
+    "id": "QUBIT_091",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": 0.2902549335689177,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_091.py"
+  },
+  {
+    "id": "QUBIT_092",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": 0.3657116290834154,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_092.py"
+  },
+  {
+    "id": "QUBIT_093",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": 0.3954411161377585,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_093.py"
+  },
+  {
+    "id": "QUBIT_094",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": 0.3900190652855031,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_094.py"
+  },
+  {
+    "id": "QUBIT_095",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": 0.03936288570915618,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_095.py"
+  },
+  {
+    "id": "QUBIT_096",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": 0.1278864676780912,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_096.py"
+  },
+  {
+    "id": "QUBIT_097",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 3,
+    "expected": 0.5308762690920155,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_097.py"
+  },
+  {
+    "id": "QUBIT_098",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": -0.2750872320685462,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_098.py"
+  },
+  {
+    "id": "QUBIT_099",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": -0.13556870282975714,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_099.py"
+  },
+  {
+    "id": "QUBIT_100",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": -0.716863525201766,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_100.py"
+  },
+  {
+    "id": "QUBIT_101",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": -0.22015899574061115,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_101.py"
+  },
+  {
+    "id": "QUBIT_102",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": 0.6045058880807352,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_102.py"
+  },
+  {
+    "id": "QUBIT_103",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": 0.04090939959014461,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_103.py"
+  },
+  {
+    "id": "QUBIT_104",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": 0.40395166425386153,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_104.py"
+  },
+  {
+    "id": "QUBIT_105",
+    "domain": "qubit",
+    "subdomain": "variational_and_qaoa",
+    "n_wires": 4,
+    "expected": 0.3941416574992019,
+    "file": "tests/04_qubit_pennylane_dropin/03_variational_and_qaoa/test_qubit_105.py"
+  },
+  {
+    "id": "QUBIT_106",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": -0.16652622418559326,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_106.py"
+  },
+  {
+    "id": "QUBIT_107",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": -2.7755575615628914e-17,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_107.py"
+  },
+  {
+    "id": "QUBIT_108",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 1.1102230246251565e-16,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_108.py"
+  },
+  {
+    "id": "QUBIT_109",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": -6.938893903907228e-18,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_109.py"
+  },
+  {
+    "id": "QUBIT_110",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": -0.3612244720795269,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_110.py"
+  },
+  {
+    "id": "QUBIT_111",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_111.py"
+  },
+  {
+    "id": "QUBIT_112",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": -0.6029895739703035,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_112.py"
+  },
+  {
+    "id": "QUBIT_113",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": -1.3877787807814457e-17,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_113.py"
+  },
+  {
+    "id": "QUBIT_114",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 2.7755575615628914e-17,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_114.py"
+  },
+  {
+    "id": "QUBIT_115",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_115.py"
+  },
+  {
+    "id": "QUBIT_116",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": -0.43259963772126603,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_116.py"
+  },
+  {
+    "id": "QUBIT_117",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_117.py"
+  },
+  {
+    "id": "QUBIT_118",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 0.2268667729136467,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_118.py"
+  },
+  {
+    "id": "QUBIT_119",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": -4.85722573273506e-17,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_119.py"
+  },
+  {
+    "id": "QUBIT_120",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": -1.1102230246251565e-16,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_120.py"
+  },
+  {
+    "id": "QUBIT_121",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 3,
+    "expected": 6.938893903907228e-18,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_121.py"
+  },
+  {
+    "id": "QUBIT_122",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 3,
+    "expected": 0.05433873280427852,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_122.py"
+  },
+  {
+    "id": "QUBIT_123",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 3,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_123.py"
+  },
+  {
+    "id": "QUBIT_124",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 3,
+    "expected": -0.08594251619387328,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_124.py"
+  },
+  {
+    "id": "QUBIT_125",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 3,
+    "expected": 6.938893903907228e-18,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_125.py"
+  },
+  {
+    "id": "QUBIT_126",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 3,
+    "expected": -1.3877787807814457e-17,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_126.py"
+  },
+  {
+    "id": "QUBIT_127",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 3,
+    "expected": -1.3877787807814457e-17,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_127.py"
+  },
+  {
+    "id": "QUBIT_128",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 3,
+    "expected": -0.43772453367533026,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_128.py"
+  },
+  {
+    "id": "QUBIT_129",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 3,
+    "expected": 0.0,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_129.py"
+  },
+  {
+    "id": "QUBIT_130",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 3,
+    "expected": 0.38777828682472837,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_130.py"
+  },
+  {
+    "id": "QUBIT_131",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 1.0,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_131.py"
+  },
+  {
+    "id": "QUBIT_132",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 0.9999999999999996,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_132.py"
+  },
+  {
+    "id": "QUBIT_133",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 1.0,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_133.py"
+  },
+  {
+    "id": "QUBIT_134",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 1.0,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_134.py"
+  },
+  {
+    "id": "QUBIT_135",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 1.0000000000000004,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_135.py"
+  },
+  {
+    "id": "QUBIT_136",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 0.9999999999999996,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_136.py"
+  },
+  {
+    "id": "QUBIT_137",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 1.0,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_137.py"
+  },
+  {
+    "id": "QUBIT_138",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 0.9999999999999996,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_138.py"
+  },
+  {
+    "id": "QUBIT_139",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 1.0,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_139.py"
+  },
+  {
+    "id": "QUBIT_140",
+    "domain": "qubit",
+    "subdomain": "gradients_and_identities",
+    "n_wires": 2,
+    "expected": 1.0000000000000004,
+    "file": "tests/04_qubit_pennylane_dropin/04_gradients_and_identities/test_qubit_140.py"
+  }
+]

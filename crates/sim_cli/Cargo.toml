@@ -1,0 +1,133 @@
+[package]
+name = "sim_cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "sim_cli"
+path = "src/main.rs"
+
+[[bin]]
+name = "vlib"
+path = "src/bin/vlib.rs"
+
+[[bin]]
+name = "vmap"
+path = "src/bin/vmap.rs"
+
+[[bin]]
+name = "vdir"
+path = "src/bin/vdir.rs"
+
+[[bin]]
+name = "vdel"
+path = "src/bin/vdel.rs"
+
+[[bin]]
+name = "vlog"
+path = "src/bin/vlog.rs"
+
+[[bin]]
+name = "vcom"
+path = "src/bin/vcom.rs"
+
+[[bin]]
+name = "vopt"
+path = "src/bin/vopt.rs"
+
+[[bin]]
+name = "vsim"
+path = "src/bin/vsim.rs"
+
+[[bin]]
+name = "wlf2vcd"
+path = "src/bin/wlf2vcd.rs"
+
+[[bin]]
+name = "vcd2wlf"
+path = "src/bin/vcd2wlf.rs"
+
+[[bin]]
+name = "vcover"
+path = "src/bin/vcover.rs"
+
+[[bin]]
+name = "verror"
+path = "src/bin/verror.rs"
+
+[[bin]]
+name = "vish"
+path = "src/bin/vish.rs"
+
+[[bin]]
+name = "questasim"
+path = "src/bin/questasim.rs"
+
+[[bin]]
+name = "xrun"
+path = "src/bin/xrun.rs"
+
+[[bin]]
+name = "xsim"
+path = "src/bin/xsim.rs"
+
+[[bin]]
+name = "interconnect"
+path = "src/bin/interconnect.rs"
+
+[[test]]
+name = "arena_stress_test"
+path = "../../tests/arena_stress_test.rs"
+
+[[test]]
+name = "oscillation_guard_test"
+path = "../../tests/oscillation_guard_test.rs"
+
+[[test]]
+name = "cdc_edge_test"
+path = "../../tests/cdc_edge_test.rs"
+
+[[test]]
+name = "ffi_panic_test"
+path = "../../tests/ffi_panic_test.rs"
+
+[[test]]
+name = "phase3_sva_sdf_gls_integration_test"
+path = "../../tests/phase3_sva_sdf_gls_integration_test.rs"
+
+[[test]]
+name = "phase4_oop_crv_integration_test"
+path = "../../tests/phase4_oop_crv_integration_test.rs"
+
+[[test]]
+name = "phase5_uvm_ucis_signoff_integration_test"
+path = "../../tests/phase5_uvm_ucis_signoff_integration_test.rs"
+
+[[test]]
+name = "phase6_mixed_language_vhdl_sv_integration_test"
+path = "../../tests/phase6_mixed_language_vhdl_sv_integration_test.rs"
+
+[[bench]]
+name = "simd_logic4_throughput"
+path = "../../benches/simd_logic4_throughput.rs"
+harness = false
+
+[dependencies]
+sim_core = { workspace = true }
+scheduler = { workspace = true }
+sva = { workspace = true }
+uvm = { workspace = true }
+ffi = { workspace = true }
+eda_solver = { workspace = true }
+frontend = { workspace = true }
+coverage = { workspace = true }
+ultra_sim = { workspace = true }
+clap = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "eda_solver"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[features]
+default = []
+z3-fallback = []
+
+[dependencies]
+sim_core = { workspace = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,22 @@
+[package]
+name = "diff_photonic_pdk"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Foundry Photonic PDK Adapters (SiEPIC, AIM, GF Fotonix), GDSII Stream Generation, and DRC/LVS Verification"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+diff_photonic_core = { workspace = true }
+diff_photonic_circuit = { workspace = true }
+diff_photonic_layout = { workspace = true }
+diff_photonic_models = { workspace = true }
+diff_photonic_quantum = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

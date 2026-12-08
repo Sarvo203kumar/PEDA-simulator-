@@ -1,0 +1,17 @@
+[package]
+name = "layout_sim"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Pure Rust native KLayout geometric database reconstruction and multiphysics EDA layout simulator"
+
+[dependencies]
+rayon = { workspace = true, optional = true }
+
+[features]
+default = []
+parallel = ["dep:rayon"]
+
+[lints]
+workspace = true

@@ -1,0 +1,40 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Simulation traces and waveforms
+*.vcd
+*.fst
+*.wlf
+*.fsdb
+*.saif
+
+# Verification and coverage databases
+*.ucdb
+*.ucis
+*.db
+*.sqlite3
+
+# Temporary files and logs
+*.log
+*.tmp
+*.out
+compile.bat
+transcript
+
+# IDE / Editor metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.iml
+
+# Python & simulation environments
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+work/
+xcelium.d/
